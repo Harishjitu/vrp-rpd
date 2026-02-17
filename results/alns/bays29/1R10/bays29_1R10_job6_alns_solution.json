@@ -1,0 +1,402 @@
+{
+  "instance": "bays29",
+  "objective": "makespan",
+  "makespan": 4344.0,
+  "total_travel_cost": 6695.0,
+  "fitness": 4344.0,
+  "solve_time_seconds": 30.69,
+  "problem": {
+    "n_customers": 28,
+    "n_agents": 6,
+    "resources_per_agent": 4
+  },
+  "routes": [
+    {
+      "agent": 0,
+      "travel_time": 1054.0,
+      "finish_time": 1744.0,
+      "stops": [
+        {
+          "time": 0,
+          "op": "D",
+          "node": 0
+        },
+        {
+          "time": 65.0,
+          "op": "D",
+          "node": 20
+        },
+        {
+          "time": 130.0,
+          "op": "D",
+          "node": 4
+        },
+        {
+          "time": 176.0,
+          "op": "D",
+          "node": 8
+        },
+        {
+          "time": 287.0,
+          "op": "D",
+          "node": 28
+        },
+        {
+          "time": 506.0,
+          "op": "P",
+          "node": 28
+        },
+        {
+          "time": 617.0,
+          "op": "P",
+          "node": 8
+        },
+        {
+          "time": 818.0,
+          "op": "D",
+          "node": 19
+        },
+        {
+          "time": 1013.0,
+          "op": "P",
+          "node": 20
+        },
+        {
+          "time": 1355.0,
+          "op": "P",
+          "node": 19
+        },
+        {
+          "time": 1620.0,
+          "op": "P",
+          "node": 4
+        },
+        {
+          "time": 1744.0,
+          "op": "P",
+          "node": 0
+        }
+      ]
+    },
+    {
+      "agent": 1,
+      "travel_time": 2280.0,
+      "finish_time": 4305.0,
+      "stops": [
+        {
+          "time": 0,
+          "op": "D",
+          "node": 0
+        },
+        {
+          "time": 80.0,
+          "op": "D",
+          "node": 5
+        },
+        {
+          "time": 135.0,
+          "op": "D",
+          "node": 11
+        },
+        {
+          "time": 214.0,
+          "op": "P",
+          "node": 5
+        },
+        {
+          "time": 589.0,
+          "op": "D",
+          "node": 21
+        },
+        {
+          "time": 960.0,
+          "op": "D",
+          "node": 25
+        },
+        {
+          "time": 1076.0,
+          "op": "D",
+          "node": 2
+        },
+        {
+          "time": 1842.0,
+          "op": "P",
+          "node": 25
+        },
+        {
+          "time": 2928.0,
+          "op": "P",
+          "node": 2
+        },
+        {
+          "time": 3363.0,
+          "op": "P",
+          "node": 21
+        },
+        {
+          "time": 3442.0,
+          "op": "D",
+          "node": 17
+        },
+        {
+          "time": 3823.0,
+          "op": "P",
+          "node": 17
+        },
+        {
+          "time": 4172.0,
+          "op": "P",
+          "node": 11
+        },
+        {
+          "time": 4305.0,
+          "op": "P",
+          "node": 0
+        }
+      ]
+    },
+    {
+      "agent": 2,
+      "travel_time": 707.0,
+      "finish_time": 2981.0,
+      "stops": [
+        {
+          "time": 0,
+          "op": "D",
+          "node": 0
+        },
+        {
+          "time": 45.0,
+          "op": "D",
+          "node": 27
+        },
+        {
+          "time": 126.0,
+          "op": "D",
+          "node": 7
+        },
+        {
+          "time": 183.0,
+          "op": "D",
+          "node": 23
+        },
+        {
+          "time": 329.0,
+          "op": "D",
+          "node": 1
+        },
+        {
+          "time": 459.0,
+          "op": "P",
+          "node": 1
+        },
+        {
+          "time": 1638.0,
+          "op": "P",
+          "node": 7
+        },
+        {
+          "time": 2178.0,
+          "op": "P",
+          "node": 23
+        },
+        {
+          "time": 2936.0,
+          "op": "P",
+          "node": 27
+        },
+        {
+          "time": 2981.0,
+          "op": "P",
+          "node": 0
+        }
+      ]
+    },
+    {
+      "agent": 3,
+      "travel_time": 1078.0,
+      "finish_time": 2142.0,
+      "stops": [
+        {
+          "time": 0,
+          "op": "D",
+          "node": 0
+        },
+        {
+          "time": 108.0,
+          "op": "D",
+          "node": 26
+        },
+        {
+          "time": 163.0,
+          "op": "D",
+          "node": 15
+        },
+        {
+          "time": 255.0,
+          "op": "D",
+          "node": 24
+        },
+        {
+          "time": 350.0,
+          "op": "D",
+          "node": 6
+        },
+        {
+          "time": 449.0,
+          "op": "P",
+          "node": 6
+        },
+        {
+          "time": 617.0,
+          "op": "D",
+          "node": 22
+        },
+        {
+          "time": 1198.0,
+          "op": "P",
+          "node": 15
+        },
+        {
+          "time": 1368.0,
+          "op": "P",
+          "node": 24
+        },
+        {
+          "time": 1625.0,
+          "op": "P",
+          "node": 22
+        },
+        {
+          "time": 2034.0,
+          "op": "P",
+          "node": 26
+        },
+        {
+          "time": 2142.0,
+          "op": "P",
+          "node": 0
+        }
+      ]
+    },
+    {
+      "agent": 4,
+      "travel_time": 882.0,
+      "finish_time": 4344.0,
+      "stops": [
+        {
+          "time": 0,
+          "op": "D",
+          "node": 0
+        },
+        {
+          "time": 228.0,
+          "op": "D",
+          "node": 14
+        },
+        {
+          "time": 308.0,
+          "op": "D",
+          "node": 9
+        },
+        {
+          "time": 698.0,
+          "op": "P",
+          "node": 9
+        },
+        {
+          "time": 798.0,
+          "op": "D",
+          "node": 18
+        },
+        {
+          "time": 893.0,
+          "op": "D",
+          "node": 10
+        },
+        {
+          "time": 1042.0,
+          "op": "P",
+          "node": 10
+        },
+        {
+          "time": 3120.0,
+          "op": "P",
+          "node": 18
+        },
+        {
+          "time": 4116.0,
+          "op": "P",
+          "node": 14
+        },
+        {
+          "time": 4344.0,
+          "op": "P",
+          "node": 0
+        }
+      ]
+    },
+    {
+      "agent": 5,
+      "travel_time": 1382.0,
+      "finish_time": 2386.0,
+      "stops": [
+        {
+          "time": 0,
+          "op": "D",
+          "node": 0
+        },
+        {
+          "time": 113.0,
+          "op": "D",
+          "node": 12
+        },
+        {
+          "time": 192.0,
+          "op": "D",
+          "node": 3
+        },
+        {
+          "time": 299.0,
+          "op": "D",
+          "node": 13
+        },
+        {
+          "time": 358.0,
+          "op": "D",
+          "node": 16
+        },
+        {
+          "time": 944.0,
+          "op": "P",
+          "node": 3
+        },
+        {
+          "time": 1051.0,
+          "op": "P",
+          "node": 13
+        },
+        {
+          "time": 1807.0,
+          "op": "P",
+          "node": 12
+        },
+        {
+          "time": 2038.0,
+          "op": "P",
+          "node": 16
+        },
+        {
+          "time": 2386.0,
+          "op": "P",
+          "node": 0
+        }
+      ]
+    }
+  ],
+  "convergence": [
+    [0, 4344.0]
+  ],
+  "unserviced_dropoffs": 0,
+  "unserviced_pickups": 0
+}

@@ -1,0 +1,102 @@
+\begin{longtable}{@{}llrrrrr@{}}
+\caption{Comparison of Heuristics, BRKGA, and ALNS across benchmark instances and scenario variants.}
+\label{tab:results_all} \\
+\toprule
+Instance & Method & Base & $2\times$ & $5\times$ & Avg.\ 1R10 & Avg.\ 1R20 \\
+\midrule
+\endfirsthead
+\multicolumn{7}{c}{{\tablename\ \thetable{} -- continued from previous page}} \\
+\toprule
+Instance & Method & Base & $2\times$ & $5\times$ & Avg.\ 1R10 & Avg.\ 1R20 \\
+\midrule
+\endhead
+\midrule
+\multicolumn{7}{r}{{Continued on next page}} \\
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+gr17 & Heuristics & 2,738 & 3,680 & 5,816 & 6,733 & 11,616 \\
+ & ALNS & 1,449 & 1,807 & \textbf{3,795} & \textbf{5,369} & \textbf{9,739} \\
+ & BRKGA & \textbf{1,405} & \textbf{1,800} & \textbf{3,795} & \textbf{5,369} & \textbf{9,739} \\
+ & ALNS Impr. \% & 47.08 & 50.90 & 34.75 & 20.26 & 16.16 \\
+ & BRKGA Impr. \% & 48.69 & 51.09 & 34.75 & 20.26 & 16.16 \\
+\midrule
+gr21 & Heuristics & 2,792 & 4,028 & 7,736 & 10,138 & 17,817 \\
+ & ALNS & 2,162 & 2,606 & 4,345 & \textbf{6,233} & \textbf{11,653} \\
+ & BRKGA & \textbf{2,125} & \textbf{2,578} & \textbf{4,322} & \textbf{6,233} & \textbf{11,653} \\
+ & ALNS Impr. \% & 22.56 & 35.30 & 43.83 & 38.51 & 34.60 \\
+ & BRKGA Impr. \% & 23.89 & 36.00 & 44.13 & 38.51 & 34.60 \\
+\midrule
+gr24 & Heuristics & 2,283 & 2,823 & 5,709 & 6,866 & 11,933 \\
+ & ALNS & 967 & \textbf{1,336} & 2,487 & 3,624 & \textbf{6,730} \\
+ & BRKGA & \textbf{960} & \textbf{1,336} & \textbf{2,479} & \textbf{3,620} & \textbf{6,730} \\
+ & ALNS Impr. \% & 57.64 & 52.67 & 56.44 & 47.22 & 43.60 \\
+ & BRKGA Impr. \% & 57.95 & 52.67 & 56.58 & 47.28 & 43.60 \\
+\midrule
+bays29 & Heuristics & 1,704 & 2,438 & 4,625 & 5,908 & 9,957 \\
+ & ALNS & 1,242 & 1,561 & \textbf{2,886} & \textbf{4,310} & \textbf{8,178} \\
+ & BRKGA & \textbf{1,084} & \textbf{1,484} & \textbf{2,886} & \textbf{4,310} & \textbf{8,178} \\
+ & ALNS Impr. \% & 27.11 & 35.97 & 37.60 & 27.05 & 17.87 \\
+ & BRKGA Impr. \% & 36.38 & 39.13 & 37.60 & 27.05 & 17.87 \\
+\midrule
+gr48 & Heuristics & 5,741 & 8,984 & 15,747 & 20,160 & 34,979 \\
+ & ALNS & 3,743 & 4,796 & 8,641 & 10,158 & 19,467 \\
+ & BRKGA & \textbf{3,145} & \textbf{3,991} & \textbf{6,974} & \textbf{10,046} & \textbf{19,449} \\
+ & ALNS Impr. \% & 34.80 & 46.62 & 45.13 & 49.61 & 44.35 \\
+ & BRKGA Impr. \% & 45.22 & 55.58 & 55.71 & 50.17 & 44.40 \\
+\midrule
+eil51 & Heuristics & 420 & 727 & 1,226 & 1,617 & 2,890 \\
+ & ALNS & 319 & 382 & 702 & 823 & 1,505 \\
+ & BRKGA & \textbf{248} & \textbf{333} & \textbf{620} & \textbf{795} & \textbf{1,466} \\
+ & ALNS Impr. \% & 24.05 & 47.46 & 42.74 & 49.11 & 47.93 \\
+ & BRKGA Impr. \% & 40.95 & 54.20 & 49.43 & 50.85 & 49.28 \\
+\midrule
+berlin52 & Heuristics & 9,076 & 15,283 & 26,789 & 36,606 & 64,700 \\
+ & ALNS & 6,168 & 7,823 & 14,401 & 17,514 & 31,250 \\
+ & BRKGA & \textbf{4,947} & \textbf{6,729} & \textbf{12,361} & \textbf{16,935} & \textbf{30,450} \\
+ & ALNS Impr. \% & 32.04 & 48.81 & 46.24 & 52.16 & 51.70 \\
+ & BRKGA Impr. \% & 45.49 & 55.97 & 53.86 & 53.74 & 52.94 \\
+\midrule
+kroA100 & Heuristics & 39,484 & 66,803 & 140,206 & 160,957 & 296,876 \\
+ & ALNS & 20,079 & 29,811 & 61,202 & 69,526 & 123,227 \\
+ & BRKGA & \textbf{18,218} & \textbf{26,900} & \textbf{52,200} & \textbf{57,257} & \textbf{99,910} \\
+ & ALNS Impr. \% & 49.15 & 55.37 & 56.35 & 56.80 & 58.49 \\
+ & BRKGA Impr. \% & 53.86 & 59.73 & 62.77 & 64.43 & 66.35 \\
+\midrule
+eil101 & Heuristics & 918 & 1,587 & 3,449 & 3,990 & 7,570 \\
+ & ALNS & 511 & 698 & 1,360 & 1,543 & 2,821 \\
+ & BRKGA & \textbf{417} & \textbf{609} & \textbf{1,248} & \textbf{1,375} & \textbf{2,414} \\
+ & ALNS Impr. \% & 44.34 & 56.02 & 60.57 & 61.32 & 62.73 \\
+ & BRKGA Impr. \% & 54.58 & 61.63 & 63.82 & 65.54 & 68.12 \\
+\midrule
+gr202 & Heuristics & 118,892 & 197,321 & 425,348 & 498,333 & 956,989 \\
+ & ALNS & 45,968 & 72,348 & 160,902 & 179,538 & 334,579 \\
+ & BRKGA & \textbf{44,577} & \textbf{71,493} & \textbf{154,755} & \textbf{169,604} & \textbf{318,902} \\
+ & ALNS Impr. \% & 61.34 & 63.33 & 62.17 & 63.97 & 65.04 \\
+ & BRKGA Impr. \% & 62.51 & 63.77 & 63.62 & 65.97 & 66.68 \\
+\midrule
+gr431 & Heuristics & 769,903 & 1,307,665 & 2,676,956 & 3,510,529 & 6,671,498 \\
+ & ALNS & \textbf{237,153} & 414,597 & 952,744 & 1,068,782 & 2,008,478 \\
+ & BRKGA & \textbf{237,153} & \textbf{405,600} & \textbf{939,030} & \textbf{1,035,496} & \textbf{1,941,286} \\
+ & ALNS Impr. \% & 69.20 & 68.29 & 64.41 & 69.55 & 69.89 \\
+ & BRKGA Impr. \% & 69.20 & 68.98 & 64.92 & 70.50 & 70.90 \\
+\midrule
+gr666 & Heuristics & 1,170,180 & 2,256,865 & 4,938,132 & 6,010,575 & 10,616,970 \\
+ & ALNS & 390,905 & 666,360 & 1,468,773 & 1,630,390 & 3,074,987 \\
+ & BRKGA & \textbf{383,516} & \textbf{651,691} & \textbf{1,435,787} & \textbf{1,579,499} & \textbf{2,977,115} \\
+ & ALNS Impr. \% & 66.59 & 70.47 & 70.26 & 72.87 & 71.04 \\
+ & BRKGA Impr. \% & 67.23 & 71.12 & 70.92 & 73.72 & 71.96 \\
+\midrule
+rat783 & Heuristics & 41,098 & 72,681 & 150,034 & 192,745 & 362,715 \\
+ & ALNS & 13,262 & 22,752 & 53,345 & 58,557 & 111,479 \\
+ & BRKGA & \textbf{12,717} & \textbf{21,960} & \textbf{51,529} & \textbf{55,829} & \textbf{106,480} \\
+ & ALNS Impr. \% & 67.73 & 68.70 & 64.44 & 69.62 & 69.27 \\
+ & BRKGA Impr. \% & 69.06 & 69.79 & 65.66 & 71.03 & 70.64 \\
+\midrule
+dsj1000 & Heuristics & 118,271,669 & 203,504,762 & 429,802,387 & 552,124,204 & 1,038,842,225 \\
+ & ALNS & 34,450,624 & 62,234,952 & 149,084,976 & 163,898,501 & -- \\
+ & BRKGA & \textbf{33,768,560} & \textbf{60,764,128} & \textbf{145,779,376} & \textbf{159,381,902} & -- \\
+ & ALNS Impr. \% & 70.87 & 69.42 & 65.31 & 70.31 & -- \\
+ & BRKGA Impr. \% & 71.45 & 70.14 & 66.08 & 71.13 & -- \\
+\end{longtable}

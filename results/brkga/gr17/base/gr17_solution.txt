@@ -1,0 +1,59 @@
+RCMADP Interleaved Solution (Makespan + LS + WS)
+Instance: gr17
+Agents: 3
+Resources per Agent: 5
+Customers: 16
+Warm Start: Enabled
+Local Search: Disabled
+
+Makespan: 1405.00
+Total Travel Cost: 3811.00
+Fitness: 1405.00
+
+Agent 0:
+  Finish Time: 1397.00
+  Route Travel Time: 1312.00
+  Operations:
+    DROPOFF Customer 12 at time 70.00 (processing: 357.00)
+    DROPOFF Customer 3 at time 97.00 (processing: 297.00)
+    DROPOFF Customer 8 at time 272.00 (processing: 641.00)
+    DROPOFF Customer 11 at time 367.00 (processing: 241.00)
+    DROPOFF Customer 15 at time 524.00 (processing: 399.00)
+    PICKUP Customer 11 at time 681.00
+    PICKUP Customer 15 at time 923.00
+    PICKUP Customer 8 at time 1125.00
+    PICKUP Customer 3 at time 1300.00
+    PICKUP Customer 12 at time 1327.00
+
+Agent 1:
+  Finish Time: 1371.00
+  Route Travel Time: 1223.00
+  Operations:
+    DROPOFF Customer 16 at time 121.00 (processing: 126.00)
+    DROPOFF Customer 13 at time 217.00 (processing: 485.00)
+    DROPOFF Customer 2 at time 291.00 (processing: 462.00)
+    DROPOFF Customer 14 at time 344.00 (processing: 114.00)
+    DROPOFF Customer 9 at time 584.00 (processing: 148.00)
+    PICKUP Customer 9 at time 732.00
+    PICKUP Customer 10 at time 886.00
+    PICKUP Customer 2 at time 996.00
+    PICKUP Customer 14 at time 1049.00
+    PICKUP Customer 13 at time 1106.00
+    DROPOFF Customer 7 at time 1214.00 (processing: 47.00)
+    PICKUP Customer 16 at time 1250.00
+
+Agent 2:
+  Finish Time: 1405.00
+  Route Travel Time: 1276.00
+  Operations:
+    DROPOFF Customer 6 at time 80.00 (processing: 727.00)
+    DROPOFF Customer 5 at time 143.00 (processing: 98.00)
+    DROPOFF Customer 10 at time 351.00 (processing: 493.00)
+    DROPOFF Customer 4 at time 412.00 (processing: 133.00)
+    DROPOFF Customer 1 at time 639.00 (processing: 129.00)
+    PICKUP Customer 1 at time 768.00
+    PICKUP Customer 4 at time 995.00
+    PICKUP Customer 5 at time 1262.00
+    PICKUP Customer 7 at time 1296.00
+    PICKUP Customer 6 at time 1325.00
+

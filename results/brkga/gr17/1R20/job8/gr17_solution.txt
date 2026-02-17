@@ -1,0 +1,59 @@
+RCMADP Interleaved Solution (Makespan + LS + WS)
+Instance: gr17
+Agents: 3
+Resources per Agent: 5
+Customers: 16
+Warm Start: Enabled
+Local Search: Disabled
+
+Makespan: 8356.00
+Total Travel Cost: 4631.00
+Fitness: 8356.00
+
+Agent 0:
+  Finish Time: 7674.00
+  Route Travel Time: 1136.00
+  Operations:
+    DROPOFF Customer 15 at time 246.00 (processing: 7182.00)
+    DROPOFF Customer 11 at time 403.00 (processing: 3615.00)
+    DROPOFF Customer 8 at time 498.00 (processing: 5769.00)
+    PICKUP Customer 11 at time 4018.00
+    PICKUP Customer 8 at time 6267.00
+    PICKUP Customer 15 at time 7428.00
+
+Agent 1:
+  Finish Time: 7326.00
+  Route Travel Time: 1466.00
+  Operations:
+    DROPOFF Customer 3 at time 91.00 (processing: 5643.00)
+    DROPOFF Customer 12 at time 118.00 (processing: 6426.00)
+    DROPOFF Customer 7 at time 186.00 (processing: 470.00)
+    DROPOFF Customer 5 at time 220.00 (processing: 1470.00)
+    DROPOFF Customer 13 at time 325.00 (processing: 6790.00)
+    PICKUP Customer 7 at time 656.00
+    DROPOFF Customer 14 at time 821.00 (processing: 2052.00)
+    PICKUP Customer 5 at time 1690.00
+    PICKUP Customer 14 at time 2873.00
+    PICKUP Customer 12 at time 6544.00
+    PICKUP Customer 3 at time 6571.00
+    PICKUP Customer 13 at time 7115.00
+
+Agent 2:
+  Finish Time: 8356.00
+  Route Travel Time: 2029.00
+  Operations:
+    DROPOFF Customer 6 at time 80.00 (processing: 4362.00)
+    DROPOFF Customer 16 at time 109.00 (processing: 252.00)
+    DROPOFF Customer 2 at time 251.00 (processing: 7854.00)
+    DROPOFF Customer 10 at time 361.00 (processing: 4437.00)
+    PICKUP Customer 10 at time 4798.00
+    DROPOFF Customer 9 at time 4952.00 (processing: 592.00)
+    DROPOFF Customer 1 at time 5241.00 (processing: 645.00)
+    PICKUP Customer 9 at time 5544.00
+    PICKUP Customer 1 at time 5886.00
+    DROPOFF Customer 4 at time 6113.00 (processing: 665.00)
+    PICKUP Customer 4 at time 6778.00
+    PICKUP Customer 2 at time 8105.00
+    PICKUP Customer 16 at time 8247.00
+    PICKUP Customer 6 at time 8276.00
+

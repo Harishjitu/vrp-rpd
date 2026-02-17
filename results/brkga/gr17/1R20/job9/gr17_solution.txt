@@ -1,0 +1,59 @@
+RCMADP Interleaved Solution (Makespan + LS + WS)
+Instance: gr17
+Agents: 3
+Resources per Agent: 5
+Customers: 16
+Warm Start: Enabled
+Local Search: Disabled
+
+Makespan: 12697.00
+Total Travel Cost: 10490.00
+Fitness: 12697.00
+
+Agent 0:
+  Finish Time: 8489.00
+  Route Travel Time: 5032.00
+  Operations:
+    DROPOFF Customer 12 at time 70.00 (processing: 2856.00)
+    DROPOFF Customer 3 at time 97.00 (processing: 3267.00)
+    DROPOFF Customer 15 at time 334.00 (processing: 7581.00)
+    DROPOFF Customer 1 at time 1079.00 (processing: 1677.00)
+    DROPOFF Customer 11 at time 1717.00 (processing: 1446.00)
+    PICKUP Customer 9 at time 2295.00
+    DROPOFF Customer 6 at time 2739.00 (processing: 2181.00)
+    PICKUP Customer 1 at time 3311.00
+    PICKUP Customer 6 at time 4920.00
+    PICKUP Customer 10 at time 7632.00
+    PICKUP Customer 11 at time 8067.00
+    PICKUP Customer 16 at time 8368.00
+
+Agent 1:
+  Finish Time: 8860.00
+  Route Travel Time: 3632.00
+  Operations:
+    DROPOFF Customer 9 at time 505.00 (processing: 1184.00)
+    DROPOFF Customer 7 at time 907.00 (processing: 564.00)
+    DROPOFF Customer 2 at time 1061.00 (processing: 3696.00)
+    DROPOFF Customer 14 at time 1114.00 (processing: 570.00)
+    PICKUP Customer 7 at time 1471.00
+    PICKUP Customer 14 at time 1684.00
+    DROPOFF Customer 16 at time 1837.00 (processing: 1386.00)
+    PICKUP Customer 2 at time 4757.00
+    PICKUP Customer 13 at time 6890.00
+    DROPOFF Customer 4 at time 7133.00 (processing: 133.00)
+    DROPOFF Customer 5 at time 7400.00 (processing: 1078.00)
+    PICKUP Customer 15 at time 7915.00
+    PICKUP Customer 4 at time 8443.00
+    PICKUP Customer 5 at time 8710.00
+
+Agent 2:
+  Finish Time: 12697.00
+  Route Travel Time: 1826.00
+  Operations:
+    DROPOFF Customer 8 at time 259.00 (processing: 12179.00)
+    DROPOFF Customer 13 at time 585.00 (processing: 6305.00)
+    PICKUP Customer 3 at time 3364.00
+    DROPOFF Customer 10 at time 3688.00 (processing: 3944.00)
+    PICKUP Customer 12 at time 3975.00
+    PICKUP Customer 8 at time 12438.00
+

@@ -1,0 +1,88 @@
+RCMADP Interleaved Solution (Makespan + LS + WS)
+Instance: gr24
+Agents: 6
+Resources per Agent: 4
+Customers: 23
+Warm Start: Enabled
+Local Search: Disabled
+
+Makespan: 7432.00
+Total Travel Cost: 4693.00
+Fitness: 7432.00
+
+Agent 0:
+  Finish Time: 5730.00
+  Route Travel Time: 1141.00
+  Operations:
+    DROPOFF Customer 3 at time 91.00 (processing: 5548.00)
+    DROPOFF Customer 7 at time 196.00 (processing: 420.00)
+    DROPOFF Customer 22 at time 350.00 (processing: 2769.00)
+    DROPOFF Customer 8 at time 421.00 (processing: 1116.00)
+    PICKUP Customer 7 at time 646.00
+    PICKUP Customer 8 at time 1537.00
+    PICKUP Customer 22 at time 3119.00
+    PICKUP Customer 3 at time 5639.00
+
+Agent 1:
+  Finish Time: 7432.00
+  Route Travel Time: 574.00
+  Operations:
+    DROPOFF Customer 5 at time 80.00 (processing: 1395.00)
+    DROPOFF Customer 23 at time 109.00 (processing: 5662.00)
+    DROPOFF Customer 14 at time 287.00 (processing: 6858.00)
+    PICKUP Customer 14 at time 7145.00
+    PICKUP Customer 23 at time 7323.00
+    PICKUP Customer 5 at time 7352.00
+
+Agent 2:
+  Finish Time: 4668.00
+  Route Travel Time: 494.00
+  Operations:
+    DROPOFF Customer 15 at time 54.00 (processing: 3114.00)
+    DROPOFF Customer 6 at time 97.00 (processing: 1260.00)
+    DROPOFF Customer 20 at time 144.00 (processing: 4380.00)
+    DROPOFF Customer 10 at time 247.00 (processing: 2124.00)
+    PICKUP Customer 10 at time 2371.00
+    PICKUP Customer 20 at time 4524.00
+    PICKUP Customer 6 at time 4571.00
+    PICKUP Customer 15 at time 4614.00
+
+Agent 3:
+  Finish Time: 5420.00
+  Route Travel Time: 757.00
+  Operations:
+    DROPOFF Customer 11 at time 70.00 (processing: 5280.00)
+    DROPOFF Customer 9 at time 189.00 (processing: 572.00)
+    PICKUP Customer 9 at time 761.00
+    DROPOFF Customer 16 at time 798.00 (processing: 304.00)
+    DROPOFF Customer 21 at time 837.00 (processing: 2205.00)
+    PICKUP Customer 16 at time 1102.00
+    DROPOFF Customer 17 at time 1181.00 (processing: 2052.00)
+    PICKUP Customer 21 at time 3042.00
+    PICKUP Customer 17 at time 3233.00
+    PICKUP Customer 11 at time 5350.00
+
+Agent 4:
+  Finish Time: 7193.00
+  Route Travel Time: 1279.00
+  Operations:
+    DROPOFF Customer 18 at time 268.00 (processing: 6600.00)
+    DROPOFF Customer 2 at time 406.00 (processing: 6290.00)
+    DROPOFF Customer 12 at time 721.00 (processing: 1962.00)
+    PICKUP Customer 12 at time 2683.00
+    DROPOFF Customer 19 at time 2820.00 (processing: 2232.00)
+    PICKUP Customer 19 at time 5052.00
+    DROPOFF Customer 1 at time 5095.00 (processing: 620.00)
+    PICKUP Customer 1 at time 5715.00
+    PICKUP Customer 18 at time 6868.00
+    PICKUP Customer 2 at time 7006.00
+
+Agent 5:
+  Finish Time: 2782.00
+  Route Travel Time: 448.00
+  Operations:
+    DROPOFF Customer 13 at time 219.00 (processing: 1694.00)
+    PICKUP Customer 13 at time 1913.00
+    DROPOFF Customer 4 at time 1992.00 (processing: 640.00)
+    PICKUP Customer 4 at time 2632.00
+

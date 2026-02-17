@@ -1,0 +1,59 @@
+RCMADP Interleaved Solution (Makespan + LS + WS)
+Instance: gr17
+Agents: 3
+Resources per Agent: 5
+Customers: 16
+Warm Start: Enabled
+Local Search: Disabled
+
+Makespan: 3795.00
+Total Travel Cost: 6981.00
+Fitness: 3795.00
+
+Agent 0:
+  Finish Time: 2412.00
+  Route Travel Time: 1930.00
+  Operations:
+    DROPOFF Customer 12 at time 70.00 (processing: 1785.00)
+    DROPOFF Customer 16 at time 125.00 (processing: 630.00)
+    DROPOFF Customer 13 at time 221.00 (processing: 2425.00)
+    DROPOFF Customer 14 at time 278.00 (processing: 570.00)
+    PICKUP Customer 7 at time 443.00
+    PICKUP Customer 16 at time 755.00
+    PICKUP Customer 5 at time 790.00
+    DROPOFF Customer 1 at time 1278.00 (processing: 645.00)
+    PICKUP Customer 4 at time 1711.00
+    PICKUP Customer 9 at time 1907.00
+
+Agent 1:
+  Finish Time: 3795.00
+  Route Travel Time: 2051.00
+  Operations:
+    DROPOFF Customer 6 at time 80.00 (processing: 3635.00)
+    DROPOFF Customer 7 at time 109.00 (processing: 235.00)
+    DROPOFF Customer 5 at time 143.00 (processing: 490.00)
+    DROPOFF Customer 2 at time 255.00 (processing: 2310.00)
+    DROPOFF Customer 10 at time 365.00 (processing: 2465.00)
+    PICKUP Customer 14 at time 848.00
+    DROPOFF Customer 9 at time 1088.00 (processing: 740.00)
+    PICKUP Customer 3 at time 1576.00
+    PICKUP Customer 12 at time 1855.00
+    PICKUP Customer 15 at time 2513.00
+    PICKUP Customer 8 at time 3471.00
+    PICKUP Customer 6 at time 3715.00
+
+Agent 2:
+  Finish Time: 3225.00
+  Route Travel Time: 3000.00
+  Operations:
+    DROPOFF Customer 3 at time 91.00 (processing: 1485.00)
+    DROPOFF Customer 8 at time 266.00 (processing: 3205.00)
+    DROPOFF Customer 11 at time 361.00 (processing: 1205.00)
+    DROPOFF Customer 15 at time 518.00 (processing: 1995.00)
+    DROPOFF Customer 4 at time 1046.00 (processing: 665.00)
+    PICKUP Customer 11 at time 1566.00
+    PICKUP Customer 1 at time 2204.00
+    PICKUP Customer 2 at time 2594.00
+    PICKUP Customer 10 at time 2830.00
+    PICKUP Customer 13 at time 3014.00
+

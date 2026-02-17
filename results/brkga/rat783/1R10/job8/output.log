@@ -1,0 +1,634 @@
+Loading distance matrix: /mnt/drive2/users/harishj/BRKGA_LLM_SORTING/LLM_assisted_BRKGA/llm-brkga/brkga/data/vrp_rpd_benchmarks/rat783/distance_matrix/rat783_matrix.txt
+Loading job times: /mnt/drive2/users/harishj/BRKGA_LLM_SORTING/LLM_assisted_BRKGA/llm-brkga/brkga/data/vrp_rpd_benchmarks/rat783/job_times/1R10/job_times_8.txt
+
+=== RCMADP Interleaved Instance (Makespan + LS + WS) ===
+Instance: rat783
+Customers: 782
+Agents: 6
+Resources per Agent: 4
+Total Resources: 24
+Chromosome Length: 3128 genes
+Objective: MINIMIZE MAKESPAN
+Warm Start: ENABLED
+Local Search: DISABLED
+Processing Times: min=2, max=6090, avg=2e+03
+Warm Start Configuration:
+  Strategy: HYBRID
+  Number of seeds: 20
+  Seed percentage: 15.0%
+  Perturb seeds: yes
+  Perturbation strength: 0.03
+  Multiple heuristics: yes
+============================================================
+
+Starting BRKGA optimization...
+Population size: 30000
+Max generations: 20000
+Warm start: ENABLED
+Local search: DISABLED
+
+Using multi-GPU mode with 8 GPUs for NSGA-II
+
+=== System Configuration ===
+Mode: BRKGA
+Population size: 30000
+Chromosome length: 3128
+Max generations: 20000
+Random seed: 3807110115216275
+Execution mode: multi_gpu
+GPUs: 8 active devices
+  GPU 0: NVIDIA L40S
+  GPU 1: NVIDIA L40S
+  GPU 2: NVIDIA L40S
+  GPU 3: NVIDIA L40S
+  GPU 4: NVIDIA L40S
+  GPU 5: NVIDIA L40S
+  GPU 6: NVIDIA L40S
+  GPU 7: NVIDIA L40S
+================================
+Random seed: 3807110115216275
+
+
+=========================================
+Starting evolution (multi_gpu)...
+=========================================
+
+Initializing population...
+Warm start: Generating 4500 seed solutions...
+Loaded external seed from: rat783_alns_chromosome.txt (3128 genes)
+Warm start: Injected 4500 seeds, 25500 random
+Population initialized in 12793.17 ms
+Initial best fitness: 57909.00
+Initialized 8 GPU islands, 3750 individuals per island
+Generation    0: Best=57909.00 [GPU-Resident]
+Generation   50: Best=57909.00 [GPU-Resident]
+Generation  100: Best=57909.00 [GPU-Resident]
+Generation  150: Best=57909.00 [GPU-Resident]
+Migration at gen 200: best fitness per island = [57909, 145111, 147315, 141082, 145817, 146434, 145677, 146125] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation  200: Best=57909.00 [GPU-Resident]
+Generation  250: Best=57909.00 [GPU-Resident]
+Generation  300: Best=57909.00 [GPU-Resident]
+Generation  350: Best=57909.00 [GPU-Resident]
+Migration at gen 400: best fitness per island = [57909, 57909, 142135, 121794, 140099, 145399, 143184, 127851] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation  400: Best=57909.00 [GPU-Resident]
+Generation  450: Best=57909.00 [GPU-Resident]
+Generation  500: Best=57909.00 [GPU-Resident]
+Generation  550: Best=57909.00 [GPU-Resident]
+Migration at gen 600: best fitness per island = [57909, 57909, 57909, 111889, 114408, 140099, 122305, 113802] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation  600: Best=57909.00 [GPU-Resident]
+Generation  650: Best=57909.00 [GPU-Resident]
+Generation  700: Best=57909.00 [GPU-Resident]
+Generation  750: Best=57909.00 [GPU-Resident]
+Migration at gen 800: best fitness per island = [57909, 57909, 57909, 57909, 105324, 106766, 109347, 107350] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation  800: Best=57909.00 [GPU-Resident]
+Generation  850: Best=57909.00 [GPU-Resident]
+Generation  900: Best=57909.00 [GPU-Resident]
+Generation  950: Best=57909.00 [GPU-Resident]
+Migration at gen 1000: best fitness per island = [57909, 57909, 57909, 57909, 57909, 103998, 106766, 105055] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 1000: Best=57909.00 [GPU-Resident]
+Generation 1050: Best=57909.00 [GPU-Resident]
+Generation 1100: Best=57909.00 [GPU-Resident]
+Generation 1150: Best=57909.00 [GPU-Resident]
+Migration at gen 1200: best fitness per island = [57909, 57909, 57909, 57909, 57909, 57909, 103998, 103530] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 1200: Best=57909.00 [GPU-Resident]
+Generation 1250: Best=57909.00 [GPU-Resident]
+Generation 1300: Best=57909.00 [GPU-Resident]
+Generation 1350: Best=56877.00 [GPU-Resident]
+Migration at gen 1400: best fitness per island = [57909, 57909, 56725, 57909, 57909, 57909, 57909, 102367] (best: 2, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 1400: Best=56725.00 [GPU-Resident]
+Generation 1450: Best=56699.00 [GPU-Resident]
+Generation 1500: Best=56699.00 [GPU-Resident]
+Generation 1550: Best=56697.00 [GPU-Resident]
+Migration at gen 1600: best fitness per island = [57909, 57909, 56504, 56725, 57909, 57909, 57909, 57909] (best: 2, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 1600: Best=56504.00 [GPU-Resident]
+Generation 1650: Best=56412.00 [GPU-Resident]
+Generation 1700: Best=56339.00 [GPU-Resident]
+Generation 1750: Best=56209.00 [GPU-Resident]
+Migration at gen 1800: best fitness per island = [57909, 57909, 56170, 56504, 56725, 57909, 57909, 57909] (best: 2, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 1800: Best=56170.00 [GPU-Resident]
+Generation 1850: Best=56133.00 [GPU-Resident]
+Generation 1900: Best=56133.00 [GPU-Resident]
+Generation 1950: Best=56133.00 [GPU-Resident]
+Migration at gen 2000: best fitness per island = [57909, 57909, 56133, 56170, 56504, 56725, 57909, 57909] (best: 2, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 2000: Best=56133.00 [GPU-Resident]
+Generation 2050: Best=56133.00 [GPU-Resident]
+Generation 2100: Best=56133.00 [GPU-Resident]
+Generation 2150: Best=56133.00 [GPU-Resident]
+Migration at gen 2200: best fitness per island = [57909, 57909, 56133, 56133, 56170, 56504, 56725, 57909] (best: 2, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 2200: Best=56133.00 [GPU-Resident]
+Generation 2250: Best=56133.00 [GPU-Resident]
+Generation 2300: Best=56133.00 [GPU-Resident]
+Generation 2350: Best=56133.00 [GPU-Resident]
+Migration at gen 2400: best fitness per island = [57909, 57909, 56133, 56133, 56133, 56170, 56504, 56725] (best: 2, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 2400: Best=56133.00 [GPU-Resident]
+Generation 2450: Best=56133.00 [GPU-Resident]
+Generation 2500: Best=56133.00 [GPU-Resident]
+Generation 2550: Best=56133.00 [GPU-Resident]
+Migration at gen 2600: best fitness per island = [56725, 57909, 56133, 56133, 56133, 56133, 56170, 56504] (best: 2, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 2600: Best=56133.00 [GPU-Resident]
+Generation 2650: Best=56133.00 [GPU-Resident]
+Generation 2700: Best=56133.00 [GPU-Resident]
+Generation 2750: Best=56133.00 [GPU-Resident]
+Migration at gen 2800: best fitness per island = [56504, 56725, 56133, 56133, 56133, 56133, 56133, 56170] (best: 2, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 2800: Best=56133.00 [GPU-Resident]
+Generation 2850: Best=56133.00 [GPU-Resident]
+Generation 2900: Best=56133.00 [GPU-Resident]
+Generation 2950: Best=56133.00 [GPU-Resident]
+Migration at gen 3000: best fitness per island = [56170, 56504, 56133, 56133, 56133, 56133, 56133, 56133] (best: 2, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 3000: Best=56133.00 [GPU-Resident]
+Generation 3050: Best=56077.00 [GPU-Resident]
+Generation 3100: Best=56041.00 [GPU-Resident]
+Generation 3150: Best=56037.00 [GPU-Resident]
+Migration at gen 3200: best fitness per island = [56133, 56170, 56133, 56133, 55999, 56133, 56133, 56133] (best: 4, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 3200: Best=55999.00 [GPU-Resident]
+Generation 3250: Best=55999.00 [GPU-Resident]
+Generation 3300: Best=55977.00 [GPU-Resident]
+Generation 3350: Best=55954.00 [GPU-Resident]
+Migration at gen 3400: best fitness per island = [56133, 56133, 56075, 56133, 55951, 55999, 56133, 56133] (best: 4, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 3400: Best=55951.00 [GPU-Resident]
+Generation 3450: Best=55939.00 [GPU-Resident]
+Generation 3500: Best=55939.00 [GPU-Resident]
+Generation 3550: Best=55939.00 [GPU-Resident]
+Migration at gen 3600: best fitness per island = [56133, 56003, 56064, 56068, 55939, 55939, 55999, 56133] (best: 4, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 3600: Best=55939.00 [GPU-Resident]
+Generation 3650: Best=55937.00 [GPU-Resident]
+Generation 3700: Best=55926.00 [GPU-Resident]
+Generation 3750: Best=55926.00 [GPU-Resident]
+Migration at gen 3800: best fitness per island = [56133, 55977, 55916, 56054, 55919, 55937, 55939, 55999] (best: 2, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 3800: Best=55916.00 [GPU-Resident]
+Generation 3850: Best=55902.00 [GPU-Resident]
+Generation 3900: Best=55902.00 [GPU-Resident]
+Generation 3950: Best=55902.00 [GPU-Resident]
+Migration at gen 4000: best fitness per island = [55999, 55975, 55902, 55886, 55918, 55918, 55926, 55939] (best: 3, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 4000: Best=55886.00 [GPU-Resident]
+Generation 4050: Best=55884.00 [GPU-Resident]
+Generation 4100: Best=55884.00 [GPU-Resident]
+Generation 4150: Best=55884.00 [GPU-Resident]
+Migration at gen 4200: best fitness per island = [55939, 55975, 55902, 55884, 55886, 55918, 55916, 55916] (best: 3, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 4200: Best=55884.00 [GPU-Resident]
+Generation 4250: Best=55884.00 [GPU-Resident]
+Generation 4300: Best=55884.00 [GPU-Resident]
+Generation 4350: Best=55884.00 [GPU-Resident]
+Migration at gen 4400: best fitness per island = [55900, 55929, 55902, 55884, 55884, 55886, 55916, 55916] (best: 3, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 4400: Best=55884.00 [GPU-Resident]
+Generation 4450: Best=55871.00 [GPU-Resident]
+Generation 4500: Best=55871.00 [GPU-Resident]
+Generation 4550: Best=55862.00 [GPU-Resident]
+Migration at gen 4600: best fitness per island = [55885, 55900, 55902, 55884, 55884, 55862, 55884, 55916] (best: 5, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 4600: Best=55862.00 [GPU-Resident]
+Generation 4650: Best=55862.00 [GPU-Resident]
+Generation 4700: Best=55862.00 [GPU-Resident]
+Generation 4750: Best=55859.00 [GPU-Resident]
+Migration at gen 4800: best fitness per island = [55885, 55851, 55893, 55884, 55884, 55862, 55862, 55884] (best: 1, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 4800: Best=55851.00 [GPU-Resident]
+Generation 4850: Best=55851.00 [GPU-Resident]
+Generation 4900: Best=55847.00 [GPU-Resident]
+Generation 4950: Best=55847.00 [GPU-Resident]
+Migration at gen 5000: best fitness per island = [55884, 55847, 55847, 55884, 55879, 55862, 55862, 55862] (best: 1, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 5000: Best=55847.00 [GPU-Resident]
+Generation 5050: Best=55847.00 [GPU-Resident]
+Generation 5100: Best=55838.00 [GPU-Resident]
+Generation 5150: Best=55834.00 [GPU-Resident]
+Migration at gen 5200: best fitness per island = [55860, 55847, 55847, 55816, 55879, 55862, 55862, 55862] (best: 3, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 5200: Best=55816.00 [GPU-Resident]
+Generation 5250: Best=55801.00 [GPU-Resident]
+Generation 5300: Best=55781.00 [GPU-Resident]
+Generation 5350: Best=55781.00 [GPU-Resident]
+Migration at gen 5400: best fitness per island = [55860, 55847, 55847, 55781, 55769, 55862, 55862, 55862] (best: 4, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 5400: Best=55769.00 [GPU-Resident]
+Generation 5450: Best=55761.00 [GPU-Resident]
+Generation 5500: Best=55746.00 [GPU-Resident]
+Generation 5550: Best=55738.00 [GPU-Resident]
+Migration at gen 5600: best fitness per island = [55860, 55847, 55847, 55781, 55732, 55769, 55862, 55862] (best: 4, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 5600: Best=55732.00 [GPU-Resident]
+Generation 5650: Best=55732.00 [GPU-Resident]
+Generation 5700: Best=55724.00 [GPU-Resident]
+Generation 5750: Best=55724.00 [GPU-Resident]
+Migration at gen 5800: best fitness per island = [55860, 55847, 55847, 55781, 55724, 55732, 55769, 55841] (best: 4, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 5800: Best=55724.00 [GPU-Resident]
+Generation 5850: Best=55724.00 [GPU-Resident]
+Generation 5900: Best=55724.00 [GPU-Resident]
+Generation 5950: Best=55724.00 [GPU-Resident]
+Migration at gen 6000: best fitness per island = [55841, 55847, 55847, 55781, 55724, 55724, 55732, 55769] (best: 4, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 6000: Best=55724.00 [GPU-Resident]
+Generation 6050: Best=55724.00 [GPU-Resident]
+Generation 6100: Best=55724.00 [GPU-Resident]
+Generation 6150: Best=55724.00 [GPU-Resident]
+Migration at gen 6200: best fitness per island = [55769, 55841, 55847, 55781, 55724, 55724, 55724, 55732] (best: 4, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 6200: Best=55724.00 [GPU-Resident]
+Generation 6250: Best=55724.00 [GPU-Resident]
+Generation 6300: Best=55717.00 [GPU-Resident]
+Generation 6350: Best=55717.00 [GPU-Resident]
+Migration at gen 6400: best fitness per island = [55732, 55732, 55841, 55781, 55724, 55724, 55724, 55710] (best: 7, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 6400: Best=55710.00 [GPU-Resident]
+Generation 6450: Best=55707.00 [GPU-Resident]
+Generation 6500: Best=55680.00 [GPU-Resident]
+Generation 6550: Best=55671.00 [GPU-Resident]
+Migration at gen 6600: best fitness per island = [55702, 55732, 55715, 55781, 55724, 55668, 55724, 55707] (best: 5, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 6600: Best=55668.00 [GPU-Resident]
+Generation 6650: Best=55659.00 [GPU-Resident]
+Generation 6700: Best=55659.00 [GPU-Resident]
+Generation 6750: Best=55659.00 [GPU-Resident]
+Migration at gen 6800: best fitness per island = [55683, 55702, 55710, 55708, 55724, 55659, 55659, 55687] (best: 5, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 6800: Best=55659.00 [GPU-Resident]
+Generation 6850: Best=55659.00 [GPU-Resident]
+Generation 6900: Best=55659.00 [GPU-Resident]
+Generation 6950: Best=55659.00 [GPU-Resident]
+Migration at gen 7000: best fitness per island = [55663, 55683, 55696, 55708, 55682, 55659, 55659, 55659] (best: 5, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 7000: Best=55659.00 [GPU-Resident]
+Generation 7050: Best=55652.00 [GPU-Resident]
+Generation 7100: Best=55645.00 [GPU-Resident]
+Generation 7150: Best=55625.00 [GPU-Resident]
+Migration at gen 7200: best fitness per island = [55623, 55663, 55683, 55677, 55669, 55659, 55657, 55659] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 7200: Best=55623.00 [GPU-Resident]
+Generation 7250: Best=55623.00 [GPU-Resident]
+Generation 7300: Best=55623.00 [GPU-Resident]
+Generation 7350: Best=55623.00 [GPU-Resident]
+Migration at gen 7400: best fitness per island = [55623, 55623, 55663, 55677, 55669, 55659, 55657, 55657] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 7400: Best=55623.00 [GPU-Resident]
+Generation 7450: Best=55623.00 [GPU-Resident]
+Generation 7500: Best=55623.00 [GPU-Resident]
+Generation 7550: Best=55623.00 [GPU-Resident]
+Migration at gen 7600: best fitness per island = [55623, 55623, 55623, 55663, 55668, 55659, 55657, 55657] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 7600: Best=55623.00 [GPU-Resident]
+Generation 7650: Best=55623.00 [GPU-Resident]
+Generation 7700: Best=55623.00 [GPU-Resident]
+Generation 7750: Best=55623.00 [GPU-Resident]
+Migration at gen 7800: best fitness per island = [55623, 55623, 55623, 55623, 55663, 55659, 55657, 55657] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 7800: Best=55623.00 [GPU-Resident]
+Generation 7850: Best=55623.00 [GPU-Resident]
+Generation 7900: Best=55623.00 [GPU-Resident]
+Generation 7950: Best=55623.00 [GPU-Resident]
+Migration at gen 8000: best fitness per island = [55623, 55623, 55623, 55623, 55623, 55659, 55657, 55656] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 8000: Best=55623.00 [GPU-Resident]
+Generation 8050: Best=55623.00 [GPU-Resident]
+Generation 8100: Best=55623.00 [GPU-Resident]
+Generation 8150: Best=55623.00 [GPU-Resident]
+Migration at gen 8200: best fitness per island = [55623, 55623, 55623, 55623, 55623, 55623, 55657, 55656] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 8200: Best=55623.00 [GPU-Resident]
+Generation 8250: Best=55623.00 [GPU-Resident]
+Generation 8300: Best=55623.00 [GPU-Resident]
+Generation 8350: Best=55623.00 [GPU-Resident]
+Migration at gen 8400: best fitness per island = [55623, 55623, 55623, 55623, 55623, 55623, 55623, 55656] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 8400: Best=55623.00 [GPU-Resident]
+Generation 8450: Best=55623.00 [GPU-Resident]
+Generation 8500: Best=55623.00 [GPU-Resident]
+Generation 8550: Best=55623.00 [GPU-Resident]
+Migration at gen 8600: best fitness per island = [55623, 55623, 55623, 55623, 55623, 55623, 55623, 55623] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 8600: Best=55623.00 [GPU-Resident]
+Generation 8650: Best=55623.00 [GPU-Resident]
+Generation 8700: Best=55623.00 [GPU-Resident]
+Generation 8750: Best=55623.00 [GPU-Resident]
+Migration at gen 8800: best fitness per island = [55623, 55623, 55623, 55623, 55623, 55623, 55623, 55623] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 8800: Best=55623.00 [GPU-Resident]
+Generation 8850: Best=55621.00 [GPU-Resident]
+Generation 8900: Best=55621.00 [GPU-Resident]
+Generation 8950: Best=55621.00 [GPU-Resident]
+Migration at gen 9000: best fitness per island = [55623, 55621, 55623, 55623, 55623, 55623, 55623, 55623] (best: 1, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 9000: Best=55621.00 [GPU-Resident]
+Generation 9050: Best=55621.00 [GPU-Resident]
+Generation 9100: Best=55621.00 [GPU-Resident]
+Generation 9150: Best=55621.00 [GPU-Resident]
+Migration at gen 9200: best fitness per island = [55623, 55621, 55621, 55623, 55623, 55623, 55623, 55623] (best: 1, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 9200: Best=55621.00 [GPU-Resident]
+Generation 9250: Best=55621.00 [GPU-Resident]
+Generation 9300: Best=55621.00 [GPU-Resident]
+Generation 9350: Best=55621.00 [GPU-Resident]
+Migration at gen 9400: best fitness per island = [55623, 55621, 55621, 55621, 55623, 55623, 55623, 55623] (best: 1, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 9400: Best=55621.00 [GPU-Resident]
+Generation 9450: Best=55621.00 [GPU-Resident]
+Generation 9500: Best=55621.00 [GPU-Resident]
+Generation 9550: Best=55621.00 [GPU-Resident]
+Migration at gen 9600: best fitness per island = [55623, 55621, 55621, 55621, 55621, 55623, 55623, 55623] (best: 1, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 9600: Best=55621.00 [GPU-Resident]
+Generation 9650: Best=55621.00 [GPU-Resident]
+Generation 9700: Best=55621.00 [GPU-Resident]
+Generation 9750: Best=55621.00 [GPU-Resident]
+Migration at gen 9800: best fitness per island = [55623, 55621, 55621, 55621, 55621, 55621, 55623, 55623] (best: 1, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 9800: Best=55621.00 [GPU-Resident]
+Generation 9850: Best=55621.00 [GPU-Resident]
+Generation 9900: Best=55621.00 [GPU-Resident]
+Generation 9950: Best=55621.00 [GPU-Resident]
+Migration at gen 10000: best fitness per island = [55623, 55621, 55621, 55621, 55621, 55621, 55621, 55623] (best: 1, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 10000: Best=55621.00 [GPU-Resident]
+Generation 10050: Best=55621.00 [GPU-Resident]
+Generation 10100: Best=55621.00 [GPU-Resident]
+Generation 10150: Best=55621.00 [GPU-Resident]
+Migration at gen 10200: best fitness per island = [55623, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 1, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 10200: Best=55621.00 [GPU-Resident]
+Generation 10250: Best=55621.00 [GPU-Resident]
+Generation 10300: Best=55621.00 [GPU-Resident]
+Generation 10350: Best=55621.00 [GPU-Resident]
+Migration at gen 10400: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 10400: Best=55621.00 [GPU-Resident]
+Generation 10450: Best=55621.00 [GPU-Resident]
+Generation 10500: Best=55621.00 [GPU-Resident]
+Generation 10550: Best=55621.00 [GPU-Resident]
+Migration at gen 10600: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 10600: Best=55621.00 [GPU-Resident]
+Generation 10650: Best=55621.00 [GPU-Resident]
+Generation 10700: Best=55621.00 [GPU-Resident]
+Generation 10750: Best=55621.00 [GPU-Resident]
+Migration at gen 10800: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 10800: Best=55621.00 [GPU-Resident]
+Generation 10850: Best=55621.00 [GPU-Resident]
+Generation 10900: Best=55621.00 [GPU-Resident]
+Generation 10950: Best=55621.00 [GPU-Resident]
+Migration at gen 11000: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 11000: Best=55621.00 [GPU-Resident]
+Generation 11050: Best=55621.00 [GPU-Resident]
+Generation 11100: Best=55621.00 [GPU-Resident]
+Generation 11150: Best=55621.00 [GPU-Resident]
+Migration at gen 11200: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 11200: Best=55621.00 [GPU-Resident]
+Generation 11250: Best=55621.00 [GPU-Resident]
+Generation 11300: Best=55621.00 [GPU-Resident]
+Generation 11350: Best=55621.00 [GPU-Resident]
+Migration at gen 11400: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 11400: Best=55621.00 [GPU-Resident]
+Generation 11450: Best=55621.00 [GPU-Resident]
+Generation 11500: Best=55621.00 [GPU-Resident]
+Generation 11550: Best=55621.00 [GPU-Resident]
+Migration at gen 11600: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 11600: Best=55621.00 [GPU-Resident]
+Generation 11650: Best=55621.00 [GPU-Resident]
+Generation 11700: Best=55621.00 [GPU-Resident]
+Generation 11750: Best=55621.00 [GPU-Resident]
+Migration at gen 11800: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 11800: Best=55621.00 [GPU-Resident]
+Generation 11850: Best=55621.00 [GPU-Resident]
+Generation 11900: Best=55621.00 [GPU-Resident]
+Generation 11950: Best=55621.00 [GPU-Resident]
+Migration at gen 12000: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 12000: Best=55621.00 [GPU-Resident]
+Generation 12050: Best=55621.00 [GPU-Resident]
+Generation 12100: Best=55621.00 [GPU-Resident]
+Generation 12150: Best=55621.00 [GPU-Resident]
+Migration at gen 12200: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 12200: Best=55621.00 [GPU-Resident]
+Generation 12250: Best=55621.00 [GPU-Resident]
+Generation 12300: Best=55621.00 [GPU-Resident]
+Generation 12350: Best=55621.00 [GPU-Resident]
+Migration at gen 12400: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 12400: Best=55621.00 [GPU-Resident]
+Generation 12450: Best=55621.00 [GPU-Resident]
+Generation 12500: Best=55621.00 [GPU-Resident]
+Generation 12550: Best=55621.00 [GPU-Resident]
+Migration at gen 12600: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 12600: Best=55621.00 [GPU-Resident]
+Generation 12650: Best=55621.00 [GPU-Resident]
+Generation 12700: Best=55621.00 [GPU-Resident]
+Generation 12750: Best=55621.00 [GPU-Resident]
+Migration at gen 12800: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 12800: Best=55621.00 [GPU-Resident]
+Generation 12850: Best=55621.00 [GPU-Resident]
+Generation 12900: Best=55621.00 [GPU-Resident]
+Generation 12950: Best=55621.00 [GPU-Resident]
+Migration at gen 13000: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 13000: Best=55621.00 [GPU-Resident]
+Generation 13050: Best=55621.00 [GPU-Resident]
+Generation 13100: Best=55621.00 [GPU-Resident]
+Generation 13150: Best=55621.00 [GPU-Resident]
+Migration at gen 13200: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 13200: Best=55621.00 [GPU-Resident]
+Generation 13250: Best=55621.00 [GPU-Resident]
+Generation 13300: Best=55621.00 [GPU-Resident]
+Generation 13350: Best=55621.00 [GPU-Resident]
+Migration at gen 13400: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 13400: Best=55621.00 [GPU-Resident]
+Generation 13450: Best=55621.00 [GPU-Resident]
+Generation 13500: Best=55621.00 [GPU-Resident]
+Generation 13550: Best=55621.00 [GPU-Resident]
+Migration at gen 13600: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 13600: Best=55621.00 [GPU-Resident]
+Generation 13650: Best=55621.00 [GPU-Resident]
+Generation 13700: Best=55621.00 [GPU-Resident]
+Generation 13750: Best=55621.00 [GPU-Resident]
+Migration at gen 13800: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55621, 55621] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 13800: Best=55621.00 [GPU-Resident]
+Generation 13850: Best=55621.00 [GPU-Resident]
+Generation 13900: Best=55609.00 [GPU-Resident]
+Generation 13950: Best=55605.00 [GPU-Resident]
+Migration at gen 14000: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55588, 55621] (best: 6, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 14000: Best=55588.00 [GPU-Resident]
+Generation 14050: Best=55585.00 [GPU-Resident]
+Generation 14100: Best=55585.00 [GPU-Resident]
+Generation 14150: Best=55585.00 [GPU-Resident]
+Migration at gen 14200: best fitness per island = [55621, 55621, 55621, 55621, 55621, 55621, 55585, 55585] (best: 6, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 14200: Best=55585.00 [GPU-Resident]
+Generation 14250: Best=55585.00 [GPU-Resident]
+Generation 14300: Best=55585.00 [GPU-Resident]
+Generation 14350: Best=55585.00 [GPU-Resident]
+Migration at gen 14400: best fitness per island = [55585, 55621, 55621, 55621, 55621, 55621, 55585, 55585] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 14400: Best=55585.00 [GPU-Resident]
+Generation 14450: Best=55585.00 [GPU-Resident]
+Generation 14500: Best=55585.00 [GPU-Resident]
+Generation 14550: Best=55585.00 [GPU-Resident]
+Migration at gen 14600: best fitness per island = [55585, 55585, 55621, 55621, 55621, 55621, 55585, 55585] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 14600: Best=55585.00 [GPU-Resident]
+Generation 14650: Best=55585.00 [GPU-Resident]
+Generation 14700: Best=55585.00 [GPU-Resident]
+Generation 14750: Best=55585.00 [GPU-Resident]
+Migration at gen 14800: best fitness per island = [55585, 55585, 55585, 55621, 55621, 55621, 55585, 55585] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 14800: Best=55585.00 [GPU-Resident]
+Generation 14850: Best=55585.00 [GPU-Resident]
+Generation 14900: Best=55585.00 [GPU-Resident]
+Generation 14950: Best=55585.00 [GPU-Resident]
+Migration at gen 15000: best fitness per island = [55585, 55585, 55585, 55585, 55621, 55621, 55585, 55585] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 15000: Best=55585.00 [GPU-Resident]
+Generation 15050: Best=55585.00 [GPU-Resident]
+Generation 15100: Best=55585.00 [GPU-Resident]
+Generation 15150: Best=55585.00 [GPU-Resident]
+Migration at gen 15200: best fitness per island = [55585, 55584, 55585, 55585, 55585, 55621, 55585, 55585] (best: 1, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 15200: Best=55584.00 [GPU-Resident]
+Generation 15250: Best=55583.00 [GPU-Resident]
+Generation 15300: Best=55583.00 [GPU-Resident]
+Generation 15350: Best=55583.00 [GPU-Resident]
+Migration at gen 15400: best fitness per island = [55585, 55583, 55583, 55585, 55585, 55585, 55585, 55585] (best: 1, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 15400: Best=55583.00 [GPU-Resident]
+Generation 15450: Best=55583.00 [GPU-Resident]
+Generation 15500: Best=55583.00 [GPU-Resident]
+Generation 15550: Best=55583.00 [GPU-Resident]
+Migration at gen 15600: best fitness per island = [55585, 55583, 55583, 55583, 55585, 55585, 55585, 55585] (best: 1, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 15600: Best=55583.00 [GPU-Resident]
+Generation 15650: Best=55583.00 [GPU-Resident]
+Generation 15700: Best=55583.00 [GPU-Resident]
+Generation 15750: Best=55583.00 [GPU-Resident]
+Migration at gen 15800: best fitness per island = [55585, 55583, 55583, 55583, 55583, 55585, 55585, 55585] (best: 1, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 15800: Best=55583.00 [GPU-Resident]
+Generation 15850: Best=55583.00 [GPU-Resident]
+Generation 15900: Best=55583.00 [GPU-Resident]
+Generation 15950: Best=55583.00 [GPU-Resident]
+Migration at gen 16000: best fitness per island = [55585, 55583, 55583, 55583, 55583, 55583, 55585, 55585] (best: 1, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 16000: Best=55583.00 [GPU-Resident]
+Generation 16050: Best=55583.00 [GPU-Resident]
+Generation 16100: Best=55583.00 [GPU-Resident]
+Generation 16150: Best=55583.00 [GPU-Resident]
+Migration at gen 16200: best fitness per island = [55585, 55583, 55583, 55583, 55583, 55583, 55583, 55585] (best: 1, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 16200: Best=55583.00 [GPU-Resident]
+Generation 16250: Best=55583.00 [GPU-Resident]
+Generation 16300: Best=55583.00 [GPU-Resident]
+Generation 16350: Best=55583.00 [GPU-Resident]
+Migration at gen 16400: best fitness per island = [55585, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 1, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 16400: Best=55583.00 [GPU-Resident]
+Generation 16450: Best=55583.00 [GPU-Resident]
+Generation 16500: Best=55583.00 [GPU-Resident]
+Generation 16550: Best=55583.00 [GPU-Resident]
+Migration at gen 16600: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 16600: Best=55583.00 [GPU-Resident]
+Generation 16650: Best=55583.00 [GPU-Resident]
+Generation 16700: Best=55583.00 [GPU-Resident]
+Generation 16750: Best=55583.00 [GPU-Resident]
+Migration at gen 16800: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 16800: Best=55583.00 [GPU-Resident]
+Generation 16850: Best=55583.00 [GPU-Resident]
+Generation 16900: Best=55583.00 [GPU-Resident]
+Generation 16950: Best=55583.00 [GPU-Resident]
+Migration at gen 17000: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 17000: Best=55583.00 [GPU-Resident]
+Generation 17050: Best=55583.00 [GPU-Resident]
+Generation 17100: Best=55583.00 [GPU-Resident]
+Generation 17150: Best=55583.00 [GPU-Resident]
+Migration at gen 17200: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 17200: Best=55583.00 [GPU-Resident]
+Generation 17250: Best=55583.00 [GPU-Resident]
+Generation 17300: Best=55583.00 [GPU-Resident]
+Generation 17350: Best=55583.00 [GPU-Resident]
+Migration at gen 17400: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 17400: Best=55583.00 [GPU-Resident]
+Generation 17450: Best=55583.00 [GPU-Resident]
+Generation 17500: Best=55583.00 [GPU-Resident]
+Generation 17550: Best=55583.00 [GPU-Resident]
+Migration at gen 17600: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 17600: Best=55583.00 [GPU-Resident]
+Generation 17650: Best=55583.00 [GPU-Resident]
+Generation 17700: Best=55583.00 [GPU-Resident]
+Generation 17750: Best=55583.00 [GPU-Resident]
+Migration at gen 17800: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 17800: Best=55583.00 [GPU-Resident]
+Generation 17850: Best=55583.00 [GPU-Resident]
+Generation 17900: Best=55583.00 [GPU-Resident]
+Generation 17950: Best=55583.00 [GPU-Resident]
+Migration at gen 18000: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 18000: Best=55583.00 [GPU-Resident]
+Generation 18050: Best=55583.00 [GPU-Resident]
+Generation 18100: Best=55583.00 [GPU-Resident]
+Generation 18150: Best=55583.00 [GPU-Resident]
+Migration at gen 18200: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 18200: Best=55583.00 [GPU-Resident]
+Generation 18250: Best=55583.00 [GPU-Resident]
+Generation 18300: Best=55583.00 [GPU-Resident]
+Generation 18350: Best=55583.00 [GPU-Resident]
+Migration at gen 18400: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 18400: Best=55583.00 [GPU-Resident]
+Generation 18450: Best=55583.00 [GPU-Resident]
+Generation 18500: Best=55583.00 [GPU-Resident]
+Generation 18550: Best=55583.00 [GPU-Resident]
+Migration at gen 18600: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 18600: Best=55583.00 [GPU-Resident]
+Generation 18650: Best=55583.00 [GPU-Resident]
+Generation 18700: Best=55583.00 [GPU-Resident]
+Generation 18750: Best=55583.00 [GPU-Resident]
+Migration at gen 18800: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 18800: Best=55583.00 [GPU-Resident]
+Generation 18850: Best=55583.00 [GPU-Resident]
+Generation 18900: Best=55583.00 [GPU-Resident]
+Generation 18950: Best=55583.00 [GPU-Resident]
+Migration at gen 19000: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 19000: Best=55583.00 [GPU-Resident]
+Generation 19050: Best=55583.00 [GPU-Resident]
+Generation 19100: Best=55583.00 [GPU-Resident]
+Generation 19150: Best=55583.00 [GPU-Resident]
+Migration at gen 19200: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 19200: Best=55583.00 [GPU-Resident]
+Generation 19250: Best=55583.00 [GPU-Resident]
+Generation 19300: Best=55583.00 [GPU-Resident]
+Generation 19350: Best=55583.00 [GPU-Resident]
+Migration at gen 19400: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 19400: Best=55583.00 [GPU-Resident]
+Generation 19450: Best=55583.00 [GPU-Resident]
+Generation 19500: Best=55583.00 [GPU-Resident]
+Generation 19550: Best=55583.00 [GPU-Resident]
+Migration at gen 19600: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 19600: Best=55583.00 [GPU-Resident]
+Generation 19650: Best=55583.00 [GPU-Resident]
+Generation 19700: Best=55583.00 [GPU-Resident]
+Generation 19750: Best=55583.00 [GPU-Resident]
+Migration at gen 19800: best fitness per island = [55583, 55583, 55583, 55583, 55583, 55583, 55583, 55583] (best: 0, ring: 3 migrants→mutant region) [best_island migrant check: gathered 3 individuals]
+Generation 19800: Best=55583.00 [GPU-Resident]
+Generation 19850: Best=55583.00 [GPU-Resident]
+Generation 19900: Best=55583.00 [GPU-Resident]
+Generation 19950: Best=55583.00 [GPU-Resident]
+Generation 19999: Best=55583.00 [GPU-Resident]
+
+=========================================
+Evolution completed!
+=========================================
+Final Results:
+  Execution time: 933.97 seconds
+  Generations: 20000/20000
+  Best fitness: 55583.000000
+
+=== Multi-GPU Performance Statistics ===
+Active GPUs: 8
+Time breakdown:
+  Evaluation: 888.25s (99.23%)
+  Crossover: 1.87s (0.21%)
+  Sorting: 4.98s (0.56%)
+
+Average time per generation:
+  Evaluation: 44.4126 ms
+  Crossover: 0.0936 ms
+  Sorting: 0.2490 ms
+=========================================
+
+========================================
+         OPTIMIZATION COMPLETE          
+========================================
+
+=== RCMADP Interleaved Solution (Makespan + LS + WS) ===
+Makespan: 55583.00
+Total Travel Cost: 77751.00
+Unserviced: 0 (0 dropoffs, 0 pickups)
+
+Agent 0:
+  Finish Time: 55528.00
+  Travel Time: 13481.00
+  Operations: D24@13.0 D36@28.0 D419@320.0 D425@342.0 P24@657.0 D16@673.0 P16@935.0 D22@946.0 P22@1522.0 D1@1538.0 P44@1588.0 D56@1594.0 P1@1641.0 D6@1645.0 P6@1771.0 D17@1782.0 P36@2296.0 D51@2314.0 P14@2619.0 D48@2645.0 P17@3636.0 D11@3652.0 P51@3724.0 D55@3735.0 P56@4139.0 D69@4158.0 P397@4581.0 D395@4597.0 P373@4660.0 D354@4679.0 P69@5616.0 D79@5620.0 P55@5875.0 D96@5911.0 P87@6205.0 D109@6227.0 P109@6801.0 D116@6811.0 P8@7164.0 D2@7181.0 P79@7356.0 D66@7368.0 P2@7617.0 D57@7662.0 P57@7837.0 D52@7841.0 P52@8393.0 D46@8397.0 P96@8844.0 D99@8860.0 P108@9527.0 D105@9536.0 P66@10707.0 D80@10716.0 P116@11338.0 D122@11344.0 P46@11557.0 D64@11568.0 P99@12290.0 D114@12307.0 P114@12342.0 D126@12359.0 P80@12596.0 D45@12617.0 P126@13031.0 D152@13046.0 P122@13649.0 D138@13658.0 P45@13819.0 D40@13829.0 P443@14253.0 D488@14345.0 P152@14931.0 D155@14945.0 P40@16254.0 D106@16300.0 P106@16348.0 D110@16350.0 P64@16662.0 D119@16706.0 P110@16845.0 D135@16865.0 P155@17017.0 D161@17023.0 P135@18080.0 D159@18110.0 P119@18157.0 D186@18205.0 P186@18364.0 D201@18375.0 P161@18895.0 D183@18912.0 P201@18978.0 D207@18984.0 P146@19514.0 D154@19524.0 P183@19682.0 D195@19693.0 P154@20152.0 D174@20171.0 P174@20623.0 D294@20761.0 P159@21290.0 D171@21311.0 P195@21653.0 D203@21672.0 P204@21753.0 D185@21772.0 P207@22208.0 D223@22220.0 P171@22331.0 D179@22338.0 P179@22350.0 D184@22370.0 P185@22682.0 D215@22705.0 P203@23355.0 D221@23373.0 P184@23982.0 D214@24004.0 P221@24525.0 D226@24529.0 P215@24597.0 D235@24611.0 P142@24896.0 D151@24910.0 P226@25137.0 D230@25150.0 P235@25182.0 D241@25189.0 P71@25399.0 D91@25409.0 P214@25694.0 D234@25708.0 P230@26270.0 D229@26280.0 P234@26332.0 D238@26350.0 P238@26512.0 D245@26521.0 P229@26650.0 D150@26719.0 P245@27457.0 D275@27476.0 P275@27719.0 D276@27724.0 P223@27836.0 D216@27866.0 P276@28176.0 D272@28195.0 P216@28470.0 D248@28529.0 P248@28977.0 P241@29298.0 D269@29316.0 P301@29459.0 D312@29470.0 P269@29620.0 D265@29626.0 D273@29680.0 P312@30602.0 D304@30611.0 P265@31006.0 D293@31048.0 P304@31423.0 D327@31453.0 P273@31870.0 D277@31881.0 P327@32269.0 D343@32282.0 P293@32540.0 D316@32557.0 P277@33266.0 D285@33291.0 P343@33632.0 D357@33643.0 P272@33825.0 D318@33862.0 P285@33889.0 D305@33912.0 P316@34285.0 D326@34298.0 P357@34623.0 D365@34634.0 P365@35214.0 D370@35232.0 P305@35440.0 D324@35456.0 P324@35651.0 D322@35664.0 P322@36156.0 D338@36170.0 P318@36312.0 D334@36327.0 P370@36411.0 D364@36423.0 P338@36524.0 D345@36537.0 P722@37102.0 D740@37113.0 P334@38727.0 D358@38764.0 P364@38839.0 D352@38849.0 P326@39140.0 D342@39183.0 P352@39273.0 D375@39292.0 P358@39464.0 D351@39472.0 P342@39933.0 D383@39961.0 P345@40527.0 D346@40548.0 P351@40792.0 D381@40823.0 P381@41270.0 D386@41274.0 P383@41690.0 D394@41702.0 P523@42527.0 D521@42536.0 P346@43284.0 D392@43318.0 P394@43415.0 D389@43435.0 P375@43772.0 D391@43798.0 P392@43976.0 D407@43989.0 P391@44221.0 D388@44230.0 P386@44319.0 D400@44333.0 P407@44413.0 D408@44414.0 P400@44945.0 D406@44956.0 P406@45656.0 D424@45672.0 P408@45975.0 D409@45981.0 P396@46350.0 D421@46376.0 P388@46795.0 D404@46814.0 P404@46883.0 D451@46943.0 P424@48557.0 D422@48584.0 P422@49197.0 D428@49206.0 P421@49365.0 D444@49411.0 P451@49713.0 P428@49762.0 D376@49872.0 D254@49990.0 P444@51415.0 P440@51535.0 D433@51551.0 D417@51566.0 P433@52155.0 D194@52360.0 P417@52550.0 D4@52854.0 P4@53389.0 D232@53556.0 P416@53892.0 D494@53972.0 P713@54540.0 P249@54937.0 P232@54954.0 P127@55045.0 D355@55233.0 P355@55273.0 
+
+Agent 1:
+  Finish Time: 55583.0
+  Travel Time: 13443.0
+  Operations: D32@77.0 D28@89.0 D9@100.0 D38@124.0 P28@342.0 D18@366.0 P32@2121.0 D62@2146.0 P62@2148.0 D73@2164.0 P9@2902.0 D29@2934.0 P18@3806.0 D7@3816.0 P38@4164.0 D47@4180.0 P47@4250.0 D63@4262.0 P413@4714.0 D401@4725.0 P29@5178.0 D35@5192.0 P490@5953.0 D511@6005.0 P63@6602.0 D70@6613.0 P76@7162.0 D88@7173.0 P70@7825.0 D84@7836.0 P7@8121.0 D19@8133.0 P84@8464.0 D98@8472.0 P19@8625.0 D30@8637.0 P88@9581.0 D94@9590.0 P35@9696.0 D58@9712.0 P30@10062.0 D21@10078.0 P94@10776.0 D97@10788.0 P98@10842.0 D101@10859.0 P101@11269.0 D104@11272.0 P21@11622.0 D34@11629.0 P34@11819.0 D13@11834.0 P86@11998.0 D74@12006.0 P13@12186.0 D31@12203.0 P31@12262.0 D25@12274.0 P97@12522.0 D75@12534.0 P498@13033.0 D547@13070.0 P104@13415.0 D107@13419.0 P75@13794.0 D82@13805.0 P25@14114.0 D20@14118.0 P60@14883.0 D67@14896.0 P67@16102.0 D85@16112.0 P85@16172.0 D81@16181.0 P82@16763.0 D93@16770.0 P81@16941.0 D61@16955.0 P20@17016.0 D15@17018.0 P15@17518.0 D26@17525.0 P138@18114.0 D146@18122.0 P93@18267.0 D115@18305.0 P61@18507.0 D49@18515.0 P26@18781.0 D23@18796.0 P115@19177.0 D132@19190.0 P132@19370.0 D136@19372.0 P136@19888.0 D142@19892.0 P111@20191.0 D53@20271.0 P291@20984.0 D204@21101.0 P49@21283.0 D33@21357.0 P23@21566.0 P33@21833.0 D43@21857.0 D139@21978.0 P237@22608.0 D246@22622.0 P43@22953.0 D54@22957.0 P53@22995.0 D41@23003.0 P41@23024.0 D50@23033.0 P54@23867.0 D68@23885.0 P50@23903.0 D71@23922.0 P439@24402.0 D633@24602.0 P151@25295.0 D160@25306.0 P91@25472.0 D102@25480.0 P139@25556.0 D162@25574.0 P102@25658.0 D92@25676.0 P162@25948.0 D168@25957.0 P92@26927.0 D89@26939.0 P89@28100.0 D77@28105.0 P77@28781.0 D103@28801.0 P68@28889.0 D65@28926.0 P65@29350.0 D129@29421.0 P129@29652.0 D128@29660.0 P178@29746.0 D175@29752.0 P103@30151.0 D153@30202.0 P168@30377.0 D156@30387.0 P175@30413.0 D197@30430.0 P128@31288.0 D143@31303.0 P197@31618.0 D199@31627.0 P199@31915.0 D205@31928.0 P156@32541.0 D163@32556.0 P143@32663.0 D149@32674.0 P153@32749.0 D158@32762.0 P149@32864.0 D125@32879.0 P125@33443.0 D120@33449.0 P120@33554.0 D123@33560.0 P158@34817.0 D166@34835.0 P166@35739.0 D182@35762.0 P182@35987.0 D187@35992.0 P123@36435.0 D117@36455.0 P205@36568.0 D189@36581.0 P314@37270.0 D328@37290.0 P117@37649.0 D137@37661.0 P163@38028.0 D164@38032.0 P189@38776.0 D181@38792.0 P187@40152.0 D200@40162.0 P181@41056.0 D172@41072.0 P137@41707.0 D208@41762.0 P164@41808.0 D210@41844.0 P622@42323.0 D634@42346.0 P172@42695.0 D209@42723.0 P210@42873.0 D211@42875.0 P211@43763.0 D218@43769.0 P727@44353.0 D723@44370.0 P208@45222.0 D224@45242.0 P218@45259.0 D250@45283.0 P200@46252.0 D274@46305.0 P250@46702.0 D268@46727.0 P268@46771.0 D280@46781.0 P209@46845.0 D231@46899.0 P231@46989.0 D239@47002.0 P274@48569.0 D302@48605.0 P239@48661.0 D257@48674.0 P257@49072.0 D258@49081.0 P280@49667.0 D289@49681.0 P224@49818.0 D249@49837.0 P615@50123.0 P258@50466.0 D267@50484.0 P289@51441.0 D299@51448.0 P267@51609.0 D321@51668.0 P255@51760.0 D266@51768.0 P321@52847.0 D320@52858.0 D124@53043.0 P266@53178.0 D242@53195.0 P242@53820.0 D290@53856.0 P494@54408.0 D292@54559.0 P299@54927.0 D344@54963.0 P410@55133.0 P332@55192.0 D331@55217.0 P344@55277.0 P331@55317.0 P145@55482.0 
+
+Agent 2:
+  Finish Time: 55573.0
+  Travel Time: 14055.0
+  Operations: D140@202.0 D131@214.0 D130@218.0 D144@237.0 P140@268.0 D157@289.0 P130@560.0 D112@581.0 P112@1807.0 D118@1819.0 P144@2223.0 D147@2233.0 P131@2378.0 D165@2407.0 P157@2569.0 D177@2585.0 P177@2666.0 D191@2674.0 P165@4038.0 D173@4047.0 P191@4514.0 D202@4530.0 P118@5356.0 D121@5370.0 P202@5440.0 D188@5452.0 P147@5544.0 D141@5553.0 P188@5699.0 D190@5700.0 P121@5924.0 D113@5936.0 P73@6268.0 D76@6274.0 P190@6391.0 D196@6404.0 P499@6699.0 D500@6712.0 P173@7143.0 D167@7155.0 P196@8234.0 D212@8251.0 P113@8708.0 D108@8713.0 P167@9143.0 D169@9152.0 P141@9273.0 D148@9287.0 P148@9518.0 D133@9528.0 P105@9569.0 D100@9579.0 P100@10734.0 D78@10749.0 P78@11226.0 D83@11232.0 P83@11601.0 D86@11608.0 P403@12058.0 D427@12086.0 P427@12172.0 D420@12181.0 P169@12536.0 D180@12550.0 P212@13141.0 D220@13149.0 P220@13412.0 D225@13418.0 P225@13420.0 D236@13435.0 P180@13870.0 D176@13875.0 P74@14316.0 D72@14331.0 P133@14778.0 D134@14780.0 P236@15859.0 D256@15873.0 P134@16220.0 D170@16249.0 P72@16499.0 D90@16510.0 P170@17053.0 D192@17066.0 P192@17312.0 D198@17322.0 P176@17625.0 D193@17637.0 P256@18193.0 D261@18204.0 P198@18344.0 D217@18360.0 P193@18840.0 D213@18860.0 P252@19045.0 D291@19076.0 P90@19814.0 D95@19825.0 P95@20609.0 D59@20638.0 P59@21043.0 D27@21065.0 P27@21131.0 D3@21154.0 P294@21386.0 D310@21395.0 P217@21680.0 D237@21696.0 P3@21868.0 D10@21874.0 P10@22519.0 D12@22529.0 P317@23313.0 D311@23320.0 P311@23356.0 D300@23369.0 P213@23819.0 D222@23830.0 P246@24654.0 D244@24666.0 P12@24841.0 D5@24857.0 P300@25181.0 D286@25192.0 P5@25422.0 D39@25448.0 P39@26103.0 D37@26120.0 P222@26598.0 D206@26611.0 P160@27106.0 P206@27309.0 D219@27336.0 P286@27395.0 D281@27405.0 D282@27415.0 P244@28042.0 D251@28050.0 P37@28316.0 D42@28325.0 P42@28492.0 D233@28633.0 P251@28743.0 D240@28752.0 P233@29128.0 D253@29142.0 P253@29480.0 D264@29497.0 P264@29794.0 D263@29800.0 P667@30689.0 D673@30695.0 P219@31029.0 D227@31042.0 P282@31543.0 D287@31551.0 P287@31568.0 D307@31582.0 P307@31743.0 D309@31750.0 P309@32073.0 D336@32097.0 P336@32383.0 D548@32544.0 P279@33074.0 D284@33081.0 P337@33201.0 D339@33210.0 P227@33328.0 D228@33332.0 P339@33720.0 D347@33727.0 P240@33815.0 D260@33835.0 P284@34233.0 D313@34256.0 P347@34348.0 D350@34356.0 P228@34691.0 D243@34702.0 P350@34969.0 D353@34979.0 P243@35122.0 D259@35137.0 P260@35795.0 D278@35806.0 P313@35966.0 D314@35978.0 P259@36145.0 D262@36151.0 P730@36867.0 D745@36878.0 P581@37177.0 D591@37182.0 P278@37633.0 D283@37637.0 P262@38101.0 D270@38114.0 P270@39494.0 D271@39495.0 P353@40127.0 D359@40139.0 P359@40374.0 D374@40387.0 P513@40516.0 D523@40527.0 P328@40965.0 D340@40975.0 P374@41213.0 D379@41223.0 P271@41685.0 D297@41709.0 P283@43107.0 D295@43123.0 P295@43420.0 D296@43425.0 P379@43671.0 D385@43678.0 P296@43795.0 D303@43800.0 P297@43949.0 D308@43957.0 P303@43998.0 D330@44022.0 P330@44166.0 D333@44176.0 P385@44294.0 D380@44300.0 P340@44425.0 D341@44449.0 P690@44771.0 D680@44781.0 P380@45056.0 D363@45075.0 P333@45200.0 D323@45207.0 P701@45544.0 D707@45552.0 P363@46155.0 D372@46169.0 P341@46349.0 D361@46362.0 P308@46517.0 D319@46534.0 P323@46615.0 D348@46637.0 P348@46907.0 D360@46913.0 P360@47451.0 D325@47514.0 P361@48952.0 D335@49028.0 P409@49088.0 P325@49422.0 D329@49435.0 D315@49480.0 P319@50394.0 D371@50486.0 P335@50912.0 D369@50952.0 P369@51206.0 D390@51230.0 P372@51299.0 D255@51438.0 P329@52471.0 D127@52620.0 P390@52814.0 D349@52858.0 P298@54874.0 P376@55281.0 P349@55302.0 P247@55389.0 
+
+Agent 3:
+  Finish Time: 55532.0
+  Travel Time: 10036.0
+  Operations: D367@323.0 D384@335.0 D387@337.0 D402@351.0 P387@681.0 D377@700.0 P384@867.0 D411@890.0 P377@2652.0 D378@2662.0 P378@3610.0 D368@3622.0 P411@4140.0 D397@4149.0 P430@4306.0 D476@4347.0 P367@4589.0 D399@4618.0 P414@4664.0 D413@4666.0 P395@5687.0 D398@5697.0 P398@6038.0 D393@6050.0 P401@6748.0 D445@6779.0 P393@6956.0 D412@6967.0 P354@7159.0 D356@7173.0 P356@8203.0 D366@8213.0 P399@9577.0 D447@9624.0 P447@10374.0 D463@10391.0 P445@11161.0 D458@11175.0 P463@11476.0 D475@11488.0 P366@11673.0 D403@11701.0 P475@11868.0 D495@11886.0 P412@12127.0 D405@12134.0 P495@12261.0 D496@12263.0 P405@12656.0 D443@12685.0 P473@13222.0 D479@13228.0 P420@13816.0 D441@13833.0 P496@14123.0 D460@14224.0 P441@14868.0 D450@14886.0 P450@16566.0 D453@16575.0 P488@16765.0 D492@16773.0 P460@17176.0 D461@17187.0 P492@17342.0 D487@17356.0 P479@17740.0 D464@17760.0 P487@18294.0 D474@18305.0 P261@18879.0 D252@18892.0 P474@19703.0 D449@19721.0 P453@19774.0 D446@19782.0 P464@20217.0 D467@20239.0 P467@20581.0 D477@20588.0 P461@20862.0 D478@20880.0 P477@21498.0 D497@21512.0 P449@21977.0 D439@21994.0 P497@22706.0 D501@22717.0 P501@23792.0 D508@23797.0 P446@24219.0 D470@24247.0 P478@24720.0 D480@24727.0 P480@25233.0 D502@25251.0 P470@25486.0 D509@25515.0 P508@25867.0 D524@25880.0 P502@26191.0 D503@26202.0 P652@26741.0 D645@26756.0 P281@27858.0 D288@28018.0 P288@28362.0 D301@28373.0 P524@28946.0 D527@28947.0 P509@29148.0 D522@29169.0 P527@29549.0 D536@29557.0 P489@29628.0 D515@29649.0 P503@30318.0 D537@30345.0 P537@30501.0 D545@30506.0 P515@31717.0 D549@31743.0 P263@32206.0 D279@32222.0 P522@32589.0 D554@32615.0 P549@33263.0 D573@33283.0 P554@33433.0 D582@33457.0 P536@34867.0 D543@34874.0 P548@34980.0 D544@34991.0 P543@36302.0 D531@36317.0 P544@36815.0 D581@36847.0 P531@37147.0 D519@37185.0 P584@38192.0 D601@38201.0 P519@38541.0 D513@38551.0 P591@39342.0 D594@39350.0 P594@39495.0 D607@39505.0 P607@39550.0 D624@39566.0 P566@39901.0 D592@39924.0 P592@39965.0 D605@39972.0 P601@40577.0 D619@40594.0 P624@40781.0 D622@40790.0 P605@40940.0 D603@40948.0 P634@42502.0 D642@42511.0 P603@42748.0 D580@42761.0 P580@42857.0 D572@42869.0 P619@44254.0 D655@44286.0 P642@44599.0 D662@44613.0 P389@44905.0 D396@44928.0 P782@45269.0 D781@45271.0 P655@45489.0 D657@45490.0 P572@45577.0 D558@45585.0 P521@46186.0 D542@46201.0 P542@46375.0 D552@46393.0 P552@47409.0 D571@47424.0 P558@47809.0 D615@47859.0 P657@48217.0 D676@48235.0 P662@48528.0 D669@48542.0 P571@48949.0 D631@48994.0 P676@49083.0 D681@49084.0 P631@49658.0 D636@49679.0 P636@49686.0 D646@49699.0 P681@49820.0 D686@49837.0 P669@49883.0 D695@49908.0 P646@50315.0 D716@50368.0 P702@50466.0 D710@50487.0 P716@51070.0 D713@51080.0 P686@52021.0 D711@52040.0 P695@52526.0 D728@52563.0 P711@52972.0 D752@53009.0 P752@53114.0 D766@53128.0 P710@53177.0 P302@53499.0 P766@53869.0 P728@53911.0 D415@54162.0 D382@54189.0 D436@54236.0 P382@54770.0 P436@54817.0 D486@54855.0 P486@55080.0 D431@55123.0 P431@55159.0 P415@55194.0 
+
+Agent 4:
+  Finish Time: 55558.0
+  Travel Time: 14269.0
+  Operations: D44@36.0 D418@324.0 D430@336.0 D438@344.0 P434@629.0 D468@655.0 P418@1274.0 D456@1310.0 P468@3434.0 D469@3437.0 P469@3570.0 D466@3590.0 P48@4097.0 D87@4121.0 P438@5184.0 D482@5219.0 P482@5795.0 D490@5802.0 P11@6300.0 D8@6310.0 P456@6790.0 D472@6816.0 P476@6997.0 D506@7030.0 P500@7038.0 D520@7057.0 P472@7608.0 D512@7637.0 P466@8358.0 D493@8396.0 P493@8630.0 D526@8659.0 P512@8827.0 D518@8834.0 P526@9744.0 D541@9765.0 P58@10948.0 D60@10949.0 P518@11366.0 D517@11372.0 P541@11525.0 D540@11535.0 P520@11550.0 D535@11565.0 P540@12054.0 D555@12066.0 P535@12080.0 D528@12102.0 P555@12417.0 D563@12432.0 P517@13022.0 D514@13042.0 P528@13158.0 D551@13174.0 P534@13475.0 D562@13498.0 P563@13650.0 D565@13659.0 P551@14129.0 D577@14147.0 P514@14982.0 P565@15023.0 D586@15044.0 D602@15052.0 P562@15202.0 D587@15230.0 P602@16076.0 D608@16082.0 P586@16142.0 D590@16152.0 P608@16677.0 D621@16689.0 P621@17184.0 D635@17195.0 P587@17318.0 D618@17339.0 P590@17754.0 D583@17758.0 P635@18109.0 D629@18116.0 P577@19241.0 D606@19266.0 P629@19811.0 D632@19823.0 P618@20105.0 P583@20206.0 D599@20217.0 D627@20257.0 P606@20272.0 D620@20285.0 P632@20693.0 D613@20705.0 P620@21125.0 D648@21151.0 P599@21482.0 D600@21487.0 P627@22005.0 D656@22032.0 P600@22657.0 D604@22674.0 P604@22754.0 D588@22772.0 P613@23095.0 D630@23113.0 P588@23582.0 D609@23596.0 P609@23970.0 D617@23976.0 P617@24410.0 D641@24424.0 P641@24662.0 D649@24674.0 P648@25093.0 D660@25105.0 P656@25152.0 D683@25175.0 P638@25365.0 D661@25386.0 P661@25611.0 D672@25627.0 P672@25793.0 D663@25807.0 P649@25823.0 P660@26261.0 D668@26274.0 D652@26309.0 P663@26837.0 D666@26846.0 P683@27155.0 D665@27171.0 P666@27336.0 D667@27339.0 P665@27477.0 D650@27490.0 P150@28744.0 D178@28787.0 P650@29938.0 D685@29961.0 P685@30513.0 D694@30527.0 P668@30624.0 D698@30649.0 P694@31287.0 D709@31303.0 P645@32266.0 D688@32300.0 P545@32672.0 D337@32833.0 P698@33178.0 D719@33193.0 P709@33328.0 D699@33339.0 P719@33379.0 D718@33387.0 P673@33581.0 D675@33587.0 P699@33650.0 D700@33656.0 P718@34383.0 D706@34397.0 P573@34570.0 D566@34581.0 P700@35216.0 D692@35229.0 P726@35312.0 D730@35325.0 P692@36117.0 D722@36146.0 P582@36321.0 D584@36327.0 P675@36839.0 D693@36857.0 P745@36920.0 D749@36936.0 P706@37193.0 D691@37208.0 P740@37761.0 D741@37776.0 P691@37899.0 D725@37957.0 P741@38162.0 D751@38171.0 P693@38504.0 D714@38519.0 P714@38611.0 D727@38623.0 P751@38677.0 D755@38684.0 P725@38752.0 D739@38760.0 P755@38964.0 D763@38974.0 P763@39409.0 D750@39427.0 P747@39626.0 D748@39645.0 P750@40249.0 D743@40268.0 P743@40794.0 D770@40819.0 P770@41052.0 D774@41064.0 P749@42016.0 D762@42029.0 P774@42660.0 D782@42669.0 P748@43275.0 D769@43297.0 P769@43498.0 D780@43529.0 P697@43753.0 D690@43763.0 P762@44177.0 D715@44223.0 P723@44874.0 D701@44893.0 P761@45033.0 D779@45064.0 P715@45315.0 D628@45381.0 P628@45565.0 D614@45574.0 P707@46156.0 D570@46258.0 P780@47099.0 D574@47261.0 P614@47344.0 D564@47404.0 P570@47889.0 D557@47912.0 P557@48434.0 D569@48444.0 P781@48623.0 P569@48802.0 D576@48807.0 D416@48922.0 P564@49034.0 D435@49207.0 P754@49922.0 D702@50039.0 P371@51008.0 P574@51161.0 D298@51384.0 D332@51439.0 P576@52537.0 P504@52586.0 D616@52672.0 P616@52987.0 D729@53104.0 D653@53161.0 P254@53485.0 D247@53506.0 P729@53883.0 P290@55278.0 P315@55300.0 P124@55468.0 
+
+Agent 5:
+  Finish Time: 55501.0
+  Travel Time: 12467.0
+  Operations: D14@8.0 D423@320.0 D429@328.0 D434@376.0 P429@1468.0 D432@1479.0 P423@2196.0 P419@2220.0 D448@2244.0 D455@2252.0 P402@2637.0 D414@2648.0 P455@2753.0 D459@2766.0 P425@2844.0 D437@2864.0 P459@3025.0 D454@3036.0 P437@3764.0 D442@3773.0 P432@3907.0 D462@3932.0 P454@3996.0 D485@4020.0 P462@4211.0 D491@4232.0 P368@4558.0 D373@4564.0 P442@5007.0 D452@5024.0 P491@5528.0 D507@5542.0 P448@5594.0 D499@5635.0 P485@6000.0 D484@6018.0 P507@6048.0 D530@6068.0 P484@6117.0 D483@6127.0 P483@6817.0 D465@6829.0 P511@6866.0 D516@6874.0 P465@6953.0 D457@6963.0 P516@7106.0 D505@7118.0 P452@7388.0 D481@7415.0 P505@7784.0 D529@7803.0 P457@7923.0 D471@7947.0 P530@8084.0 D539@8089.0 P529@8153.0 D533@8159.0 P533@9615.0 D550@9626.0 P471@11007.0 D498@11026.0 P481@11085.0 D510@11106.0 P510@11454.0 D525@11467.0 P550@11646.0 D553@11658.0 P506@11950.0 D534@11972.0 P539@12148.0 D546@12151.0 P546@12157.0 D538@12168.0 P458@12315.0 D473@12332.0 P525@12775.0 D532@12786.0 P538@13176.0 D560@13193.0 P532@13676.0 D559@13693.0 P559@14039.0 D567@14047.0 P560@14089.0 D568@14094.0 P547@14231.0 D575@14250.0 P568@14496.0 D561@14510.0 P567@14929.0 D579@14945.0 P553@14979.0 P561@14990.0 D578@14997.0 D585@15011.0 P585@15067.0 D593@15071.0 P578@16810.0 D596@16825.0 P107@17443.0 D111@17456.0 P593@18083.0 D610@18095.0 P610@18225.0 D625@18237.0 P575@18867.0 D595@18884.0 P595@19286.0 D623@19306.0 P596@19591.0 D597@19597.0 P579@19655.0 D589@19694.0 P589@20326.0 D598@20335.0 P623@21231.0 D637@21240.0 P637@21342.0 D639@21345.0 P310@21907.0 D317@21918.0 P625@22381.0 D647@22401.0 P639@22692.0 D664@22715.0 P597@22945.0 D611@22959.0 P630@23571.0 D638@23581.0 P611@23695.0 D426@23903.0 P598@24711.0 D612@24725.0 P647@24901.0 D651@24905.0 P651@25173.0 D658@25178.0 P633@25282.0 D640@25295.0 P426@25502.0 D489@25565.0 P612@26517.0 D659@26554.0 P640@26576.0 P664@26935.0 D671@26942.0 D674@27008.0 P658@27248.0 D677@27261.0 P671@28187.0 D682@28191.0 P659@28615.0 D654@28628.0 P674@29018.0 D679@29031.0 P679@29297.0 D684@29306.0 P654@30184.0 D644@30196.0 P644@30772.0 D670@30794.0 P682@30998.0 D696@31016.0 P696@31536.0 D703@31537.0 P677@31765.0 D687@31773.0 P703@31843.0 D724@31865.0 P687@31932.0 D708@31944.0 P724@32915.0 D733@32921.0 P684@33370.0 D678@33379.0 P678@33703.0 D689@33724.0 P670@33874.0 D704@33896.0 P689@34134.0 D705@34147.0 P705@34157.0 D717@34178.0 P733@34692.0 D737@34698.0 P717@34908.0 D734@34919.0 P688@35040.0 D726@35072.0 P734@35828.0 D744@35838.0 P708@36216.0 D735@36249.0 P735@36361.0 D731@36373.0 P731@36437.0 D742@36444.0 P737@37068.0 D746@37083.0 P746@37098.0 D760@37112.0 P704@37523.0 D721@37562.0 P721@37990.0 D738@38002.0 P738@38030.0 D757@38045.0 P744@38646.0 D759@38660.0 P739@38994.0 D747@39003.0 P759@39348.0 D764@39350.0 P760@39482.0 D771@39496.0 P771@39605.0 D777@39631.0 P777@39767.0 D768@39777.0 P742@40094.0 D756@40114.0 P756@40387.0 D758@40389.0 P757@40502.0 D775@40521.0 P764@40925.0 D767@40969.0 P775@41187.0 D778@41216.0 P758@42468.0 D732@42491.0 P768@42583.0 D697@42673.0 P778@43085.0 D776@43094.0 P776@43564.0 D772@43580.0 P772@43726.0 D773@43728.0 P773@43950.0 D765@43963.0 P765@44387.0 D761@44403.0 P767@44466.0 D753@44493.0 P732@44991.0 D736@45002.0 P753@45069.0 D754@45072.0 P680@45885.0 D362@46132.0 P362@46556.0 D712@46827.0 P712@47875.0 D720@47911.0 P720@48395.0 D556@48526.0 P779@48722.0 P736@48807.0 D410@49053.0 D306@49135.0 P556@49732.0 D440@49834.0 P435@50205.0 D145@50422.0 P306@51665.0 D504@51817.0 P194@52948.0 D626@53264.0 P626@54216.0 D643@54242.0 P653@54341.0 P643@55002.0 P320@55244.0 P292@55273.0 
+
+Solve Time: 933.97 seconds
+Solution Valid: YES
+
+=== Warm Start Statistics ===
+Seeds injected: 4500
+Best seed fitness: 57909.0000
+Average seed fitness: 173952.7444
+===============================
+
+Solution exported to: rat783_solution.txt
+JSON exported to: rat783_solution.json

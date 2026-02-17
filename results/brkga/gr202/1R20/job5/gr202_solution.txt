@@ -1,0 +1,444 @@
+RCMADP Interleaved Solution (Makespan + LS + WS)
+Instance: gr202
+Agents: 6
+Resources per Agent: 4
+Customers: 201
+Warm Start: Enabled
+Local Search: Disabled
+
+Makespan: 315137.00
+Total Travel Cost: 318663.00
+Fitness: 315137.00
+
+Agent 0:
+  Finish Time: 315104.00
+  Route Travel Time: 47120.00
+  Operations:
+    DROPOFF Customer 1 at time 1449.00 (processing: 7812.00)
+    DROPOFF Customer 13 at time 1947.00 (processing: 56151.00)
+    DROPOFF Customer 22 at time 2952.00 (processing: 34174.00)
+    DROPOFF Customer 105 at time 3788.00 (processing: 2709.00)
+    PICKUP Customer 98 at time 4119.00
+    PICKUP Customer 99 at time 6638.00
+    DROPOFF Customer 23 at time 7623.00 (processing: 69147.00)
+    DROPOFF Customer 135 at time 8358.00 (processing: 2462.00)
+    PICKUP Customer 22 at time 37126.00
+    DROPOFF Customer 95 at time 38241.00 (processing: 14336.00)
+    PICKUP Customer 95 at time 52577.00
+    DROPOFF Customer 28 at time 53560.00 (processing: 13572.00)
+    PICKUP Customer 120 at time 56425.00
+    DROPOFF Customer 112 at time 56576.00 (processing: 60181.00)
+    PICKUP Customer 123 at time 83061.00
+    DROPOFF Customer 111 at time 83346.00 (processing: 48944.00)
+    PICKUP Customer 125 at time 95331.00
+    DROPOFF Customer 164 at time 95980.00 (processing: 25528.00)
+    PICKUP Customer 121 at time 103169.00
+    DROPOFF Customer 115 at time 103372.00 (processing: 21624.00)
+    PICKUP Customer 112 at time 116757.00
+    DROPOFF Customer 113 at time 116845.00 (processing: 105120.00)
+    PICKUP Customer 115 at time 124996.00
+    DROPOFF Customer 69 at time 126490.00 (processing: 60330.00)
+    PICKUP Customer 10 at time 129388.00
+    DROPOFF Customer 26 at time 129874.00 (processing: 22648.00)
+    PICKUP Customer 131 at time 130450.00
+    DROPOFF Customer 138 at time 130655.00 (processing: 13804.00)
+    PICKUP Customer 114 at time 138212.00
+    DROPOFF Customer 100 at time 138314.00 (processing: 73425.00)
+    PICKUP Customer 94 at time 145845.00
+    DROPOFF Customer 96 at time 146011.00 (processing: 64470.00)
+    PICKUP Customer 26 at time 152522.00
+    DROPOFF Customer 27 at time 152572.00 (processing: 59319.00)
+    PICKUP Customer 39 at time 173225.00
+    DROPOFF Customer 36 at time 173493.00 (processing: 39045.00)
+    PICKUP Customer 176 at time 182065.00
+    DROPOFF Customer 190 at time 182485.00 (processing: 3310.00)
+    PICKUP Customer 187 at time 202612.00
+    DROPOFF Customer 189 at time 202752.00 (processing: 44800.00)
+    PICKUP Customer 63 at time 205026.00
+    DROPOFF Customer 65 at time 205222.00 (processing: 21976.00)
+    PICKUP Customer 179 at time 211932.00
+    DROPOFF Customer 199 at time 212805.00 (processing: 14190.00)
+    PICKUP Customer 113 at time 221965.00
+    DROPOFF Customer 144 at time 222809.00 (processing: 60768.00)
+    PICKUP Customer 139 at time 232065.00
+    DROPOFF Customer 154 at time 233144.00 (processing: 77130.00)
+    PICKUP Customer 142 at time 253296.00
+    DROPOFF Customer 147 at time 253767.00 (processing: 57720.00)
+    PICKUP Customer 148 at time 264496.00
+    DROPOFF Customer 151 at time 264860.00 (processing: 878.00)
+    PICKUP Customer 151 at time 265738.00
+    DROPOFF Customer 152 at time 265824.00 (processing: 31472.00)
+    PICKUP Customer 144 at time 283577.00
+    DROPOFF Customer 49 at time 284700.00 (processing: 27286.00)
+    PICKUP Customer 193 at time 297414.00
+    DROPOFF Customer 48 at time 299257.00 (processing: 10692.00)
+    PICKUP Customer 143 at time 300736.00
+    PICKUP Customer 201 at time 308904.00
+    PICKUP Customer 192 at time 310720.00
+    PICKUP Customer 197 at time 310951.00
+
+Agent 1:
+  Finish Time: 315042.00
+  Route Travel Time: 45266.00
+  Operations:
+    DROPOFF Customer 132 at time 3315.00 (processing: 19532.00)
+    DROPOFF Customer 133 at time 3425.00 (processing: 6224.00)
+    DROPOFF Customer 161 at time 4249.00 (processing: 16796.00)
+    DROPOFF Customer 141 at time 5670.00 (processing: 101983.00)
+    PICKUP Customer 153 at time 8639.00
+    PICKUP Customer 1 at time 10597.00
+    DROPOFF Customer 21 at time 11918.00 (processing: 50571.00)
+    DROPOFF Customer 121 at time 12729.00 (processing: 90440.00)
+    PICKUP Customer 21 at time 62489.00
+    DROPOFF Customer 125 at time 63210.00 (processing: 32121.00)
+    PICKUP Customer 28 at time 67132.00
+    DROPOFF Customer 116 at time 68017.00 (processing: 30060.00)
+    PICKUP Customer 23 at time 76770.00
+    DROPOFF Customer 24 at time 76972.00 (processing: 25295.00)
+    PICKUP Customer 16 at time 81107.00
+    DROPOFF Customer 131 at time 82340.00 (processing: 47736.00)
+    PICKUP Customer 126 at time 91221.00
+    DROPOFF Customer 165 at time 92549.00 (processing: 18546.00)
+    PICKUP Customer 24 at time 102267.00
+    DROPOFF Customer 145 at time 102644.00 (processing: 16767.00)
+    PICKUP Customer 141 at time 107653.00
+    DROPOFF Customer 128 at time 107959.00 (processing: 49712.00)
+    PICKUP Customer 145 at time 119411.00
+    DROPOFF Customer 130 at time 120308.00 (processing: 3744.00)
+    PICKUP Customer 130 at time 124052.00
+    DROPOFF Customer 129 at time 124126.00 (processing: 31430.00)
+    PICKUP Customer 137 at time 132146.00
+    DROPOFF Customer 122 at time 132550.00 (processing: 109480.00)
+    PICKUP Customer 111 at time 132814.00
+    DROPOFF Customer 94 at time 133015.00 (processing: 12830.00)
+    PICKUP Customer 129 at time 155556.00
+    DROPOFF Customer 37 at time 155719.00 (processing: 13775.00)
+    PICKUP Customer 128 at time 157671.00
+    DROPOFF Customer 117 at time 157928.00 (processing: 31596.00)
+    PICKUP Customer 37 at time 169494.00
+    DROPOFF Customer 39 at time 169597.00 (processing: 3628.00)
+    PICKUP Customer 40 at time 172429.00
+    DROPOFF Customer 102 at time 172470.00 (processing: 101888.00)
+    PICKUP Customer 117 at time 189524.00
+    DROPOFF Customer 119 at time 189652.00 (processing: 6783.00)
+    PICKUP Customer 194 at time 200100.00
+    DROPOFF Customer 192 at time 200480.00 (processing: 110240.00)
+    PICKUP Customer 196 at time 219268.00
+    DROPOFF Customer 198 at time 219485.00 (processing: 5872.00)
+    PICKUP Customer 199 at time 226995.00
+    DROPOFF Customer 197 at time 227300.00 (processing: 81216.00)
+    PICKUP Customer 189 at time 247552.00
+    PICKUP Customer 66 at time 249898.00
+    DROPOFF Customer 55 at time 250863.00 (processing: 31759.00)
+    DROPOFF Customer 75 at time 254818.00 (processing: 43461.00)
+    PICKUP Customer 103 at time 259894.00
+    DROPOFF Customer 41 at time 260088.00 (processing: 52098.00)
+    PICKUP Customer 102 at time 274358.00
+    DROPOFF Customer 45 at time 274443.00 (processing: 14025.00)
+    PICKUP Customer 118 at time 275516.00
+    DROPOFF Customer 106 at time 275679.00 (processing: 4000.00)
+    PICKUP Customer 106 at time 279679.00
+    DROPOFF Customer 108 at time 279700.00 (processing: 31050.00)
+    PICKUP Customer 45 at time 288468.00
+    DROPOFF Customer 109 at time 288590.00 (processing: 23352.00)
+    PICKUP Customer 108 at time 310750.00
+    PICKUP Customer 109 at time 311942.00
+    PICKUP Customer 104 at time 312011.00
+    PICKUP Customer 46 at time 312218.00
+
+Agent 2:
+  Finish Time: 315080.00
+  Route Travel Time: 46873.00
+  Operations:
+    DROPOFF Customer 2 at time 1514.00 (processing: 53980.00)
+    DROPOFF Customer 98 at time 3233.00 (processing: 886.00)
+    DROPOFF Customer 99 at time 3386.00 (processing: 3252.00)
+    DROPOFF Customer 153 at time 5001.00 (processing: 3638.00)
+    PICKUP Customer 105 at time 6546.00
+    DROPOFF Customer 123 at time 6867.00 (processing: 76194.00)
+    PICKUP Customer 6 at time 39805.00
+    DROPOFF Customer 8 at time 40114.00 (processing: 94095.00)
+    PICKUP Customer 3 at time 66008.00
+    DROPOFF Customer 12 at time 66399.00 (processing: 67032.00)
+    PICKUP Customer 9 at time 73845.00
+    DROPOFF Customer 17 at time 74105.00 (processing: 1656.00)
+    PICKUP Customer 17 at time 75761.00
+    DROPOFF Customer 10 at time 75968.00 (processing: 53420.00)
+    PICKUP Customer 78 at time 95464.00
+    DROPOFF Customer 127 at time 97817.00 (processing: 92880.00)
+    PICKUP Customer 7 at time 112419.00
+    DROPOFF Customer 11 at time 112953.00 (processing: 4434.00)
+    PICKUP Customer 11 at time 117387.00
+    DROPOFF Customer 18 at time 117608.00 (processing: 15237.00)
+    PICKUP Customer 60 at time 127056.00
+    DROPOFF Customer 114 at time 128037.00 (processing: 10175.00)
+    PICKUP Customer 18 at time 132845.00
+    DROPOFF Customer 20 at time 132968.00 (processing: 35985.00)
+    PICKUP Customer 19 at time 142534.00
+    DROPOFF Customer 25 at time 142716.00 (processing: 12856.00)
+    PICKUP Customer 172 at time 149710.00
+    DROPOFF Customer 176 at time 149965.00 (processing: 32100.00)
+    PICKUP Customer 25 at time 155572.00
+    DROPOFF Customer 32 at time 155751.00 (processing: 11648.00)
+    PICKUP Customer 32 at time 167399.00
+    DROPOFF Customer 31 at time 167569.00 (processing: 92169.00)
+    PICKUP Customer 20 at time 168953.00
+    DROPOFF Customer 182 at time 171128.00 (processing: 29080.00)
+    PICKUP Customer 14 at time 183122.00
+    DROPOFF Customer 30 at time 183670.00 (processing: 70444.00)
+    PICKUP Customer 127 at time 190697.00
+    DROPOFF Customer 118 at time 191126.00 (processing: 84390.00)
+    PICKUP Customer 36 at time 212538.00
+    DROPOFF Customer 35 at time 212766.00 (processing: 46188.00)
+    PICKUP Customer 34 at time 215557.00
+    DROPOFF Customer 33 at time 215732.00 (processing: 6748.00)
+    PICKUP Customer 33 at time 222480.00
+    DROPOFF Customer 52 at time 222630.00 (processing: 37648.00)
+    PICKUP Customer 122 at time 242030.00
+    DROPOFF Customer 104 at time 242263.00 (processing: 69729.00)
+    PICKUP Customer 30 at time 254114.00
+    DROPOFF Customer 42 at time 254561.00 (processing: 18078.00)
+    PICKUP Customer 52 at time 260278.00
+    DROPOFF Customer 43 at time 260550.00 (processing: 23330.00)
+    PICKUP Customer 42 at time 272639.00
+    DROPOFF Customer 44 at time 272754.00 (processing: 36233.00)
+    PICKUP Customer 43 at time 283880.00
+    DROPOFF Customer 46 at time 283990.00 (processing: 27648.00)
+    PICKUP Customer 55 at time 284313.00
+    DROPOFF Customer 74 at time 287563.00 (processing: 23895.00)
+    PICKUP Customer 44 at time 308987.00
+    DROPOFF Customer 110 at time 309202.00 (processing: 144.00)
+    PICKUP Customer 110 at time 309346.00
+    PICKUP Customer 49 at time 311986.00
+    PICKUP Customer 47 at time 312132.00
+    PICKUP Customer 41 at time 312308.00
+
+Agent 3:
+  Finish Time: 315137.00
+  Route Travel Time: 63767.00
+  Operations:
+    DROPOFF Customer 4 at time 1721.00 (processing: 93582.00)
+    DROPOFF Customer 15 at time 2503.00 (processing: 47685.00)
+    DROPOFF Customer 3 at time 3200.00 (processing: 62808.00)
+    DROPOFF Customer 7 at time 3321.00 (processing: 109098.00)
+    PICKUP Customer 133 at time 9649.00
+    DROPOFF Customer 120 at time 10009.00 (processing: 46416.00)
+    PICKUP Customer 15 at time 50188.00
+    DROPOFF Customer 29 at time 50825.00 (processing: 70125.00)
+    PICKUP Customer 2 at time 55494.00
+    DROPOFF Customer 50 at time 56574.00 (processing: 7194.00)
+    PICKUP Customer 13 at time 58098.00
+    DROPOFF Customer 51 at time 59131.00 (processing: 49376.00)
+    PICKUP Customer 50 at time 63768.00
+    DROPOFF Customer 53 at time 63908.00 (processing: 50544.00)
+    PICKUP Customer 167 at time 69818.00
+    DROPOFF Customer 9 at time 71475.00 (processing: 2370.00)
+    PICKUP Customer 4 at time 95303.00
+    DROPOFF Customer 54 at time 96990.00 (processing: 108020.00)
+    PICKUP Customer 51 at time 108507.00
+    DROPOFF Customer 56 at time 108706.00 (processing: 9120.00)
+    PICKUP Customer 53 at time 114452.00
+    DROPOFF Customer 57 at time 114669.00 (processing: 9484.00)
+    PICKUP Customer 56 at time 117826.00
+    DROPOFF Customer 59 at time 117927.00 (processing: 4980.00)
+    PICKUP Customer 29 at time 120950.00
+    DROPOFF Customer 68 at time 121433.00 (processing: 11745.00)
+    PICKUP Customer 59 at time 122907.00
+    DROPOFF Customer 60 at time 122958.00 (processing: 4098.00)
+    PICKUP Customer 68 at time 133178.00
+    DROPOFF Customer 58 at time 133634.00 (processing: 16552.00)
+    PICKUP Customer 58 at time 150186.00
+    DROPOFF Customer 70 at time 150453.00 (processing: 714.00)
+    PICKUP Customer 70 at time 151167.00
+    DROPOFF Customer 71 at time 151308.00 (processing: 108069.00)
+    PICKUP Customer 178 at time 158107.00
+    DROPOFF Customer 180 at time 158334.00 (processing: 20620.00)
+    PICKUP Customer 61 at time 162709.00
+    DROPOFF Customer 77 at time 164495.00 (processing: 5145.00)
+    PICKUP Customer 77 at time 169640.00
+    DROPOFF Customer 62 at time 171377.00 (processing: 26200.00)
+    PICKUP Customer 162 at time 185800.00
+    DROPOFF Customer 93 at time 186387.00 (processing: 68508.00)
+    PICKUP Customer 69 at time 187804.00
+    DROPOFF Customer 72 at time 188078.00 (processing: 9480.00)
+    PICKUP Customer 119 at time 196435.00
+    DROPOFF Customer 103 at time 196623.00 (processing: 63271.00)
+    PICKUP Customer 62 at time 197577.00
+    DROPOFF Customer 64 at time 197637.00 (processing: 93645.00)
+    PICKUP Customer 72 at time 197953.00
+    DROPOFF Customer 63 at time 198171.00 (processing: 6855.00)
+    PICKUP Customer 54 at time 205010.00
+    DROPOFF Customer 76 at time 207531.00 (processing: 12324.00)
+    PICKUP Customer 27 at time 211891.00
+    DROPOFF Customer 34 at time 212287.00 (processing: 3270.00)
+    PICKUP Customer 76 at time 219855.00
+    DROPOFF Customer 66 at time 221475.00 (processing: 25262.00)
+    PICKUP Customer 65 at time 227198.00
+    DROPOFF Customer 84 at time 227700.00 (processing: 45464.00)
+    PICKUP Customer 71 at time 259377.00
+    DROPOFF Customer 67 at time 260206.00 (processing: 46152.00)
+    PICKUP Customer 84 at time 273164.00
+    DROPOFF Customer 82 at time 273719.00 (processing: 9048.00)
+    PICKUP Customer 82 at time 282767.00
+    DROPOFF Customer 143 at time 284956.00 (processing: 15780.00)
+    PICKUP Customer 64 at time 291282.00
+    DROPOFF Customer 73 at time 292620.00 (processing: 17667.00)
+    PICKUP Customer 67 at time 306358.00
+    PICKUP Customer 83 at time 308767.00
+    PICKUP Customer 73 at time 310287.00
+    PICKUP Customer 74 at time 311724.00
+
+Agent 4:
+  Finish Time: 314946.00
+  Route Travel Time: 60374.00
+  Operations:
+    DROPOFF Customer 88 at time 3745.00 (processing: 2006.00)
+    DROPOFF Customer 89 at time 3919.00 (processing: 51368.00)
+    DROPOFF Customer 90 at time 4109.00 (processing: 98380.00)
+    DROPOFF Customer 86 at time 4486.00 (processing: 21525.00)
+    PICKUP Customer 88 at time 5751.00
+    DROPOFF Customer 85 at time 6075.00 (processing: 2535.00)
+    PICKUP Customer 85 at time 8610.00
+    DROPOFF Customer 80 at time 9251.00 (processing: 62796.00)
+    PICKUP Customer 161 at time 21045.00
+    DROPOFF Customer 124 at time 21943.00 (processing: 41300.00)
+    PICKUP Customer 86 at time 26011.00
+    DROPOFF Customer 156 at time 26569.00 (processing: 5968.00)
+    PICKUP Customer 156 at time 32537.00
+    DROPOFF Customer 157 at time 32683.00 (processing: 871.00)
+    PICKUP Customer 89 at time 55287.00
+    DROPOFF Customer 79 at time 55683.00 (processing: 39315.00)
+    PICKUP Customer 124 at time 63243.00
+    DROPOFF Customer 126 at time 63789.00 (processing: 27432.00)
+    PICKUP Customer 80 at time 72047.00
+    DROPOFF Customer 81 at time 72199.00 (processing: 19255.00)
+    PICKUP Customer 158 at time 75633.00
+    DROPOFF Customer 159 at time 75824.00 (processing: 9136.00)
+    PICKUP Customer 159 at time 84960.00
+    DROPOFF Customer 160 at time 85077.00 (processing: 61488.00)
+    PICKUP Customer 81 at time 91454.00
+    DROPOFF Customer 78 at time 91995.00 (processing: 3469.00)
+    PICKUP Customer 79 at time 94998.00
+    DROPOFF Customer 137 at time 97016.00 (processing: 35130.00)
+    PICKUP Customer 90 at time 102489.00
+    DROPOFF Customer 163 at time 103311.00 (processing: 24710.00)
+    PICKUP Customer 165 at time 111095.00
+    DROPOFF Customer 171 at time 111393.00 (processing: 16610.00)
+    PICKUP Customer 164 at time 121508.00
+    DROPOFF Customer 61 at time 123061.00 (processing: 39648.00)
+    PICKUP Customer 171 at time 128003.00
+    DROPOFF Customer 177 at time 128281.00 (processing: 27612.00)
+    PICKUP Customer 12 at time 133431.00
+    DROPOFF Customer 19 at time 133987.00 (processing: 8547.00)
+    PICKUP Customer 160 at time 146565.00
+    DROPOFF Customer 178 at time 147303.00 (processing: 10804.00)
+    PICKUP Customer 177 at time 155893.00
+    DROPOFF Customer 181 at time 156220.00 (processing: 34482.00)
+    PICKUP Customer 180 at time 178954.00
+    DROPOFF Customer 187 at time 179557.00 (processing: 23055.00)
+    PICKUP Customer 181 at time 190702.00
+    DROPOFF Customer 194 at time 190902.00 (processing: 9198.00)
+    PICKUP Customer 182 at time 200208.00
+    DROPOFF Customer 195 at time 200419.00 (processing: 36333.00)
+    PICKUP Customer 96 at time 210481.00
+    DROPOFF Customer 142 at time 211581.00 (processing: 41715.00)
+    PICKUP Customer 195 at time 236752.00
+    DROPOFF Customer 200 at time 237575.00 (processing: 3585.00)
+    PICKUP Customer 200 at time 241160.00
+    DROPOFF Customer 201 at time 241908.00 (processing: 66996.00)
+    PICKUP Customer 173 at time 244514.00
+    DROPOFF Customer 83 at time 246289.00 (processing: 62478.00)
+    PICKUP Customer 31 at time 259738.00
+    DROPOFF Customer 107 at time 260519.00 (processing: 36988.00)
+    PICKUP Customer 92 at time 275940.00
+    DROPOFF Customer 47 at time 276434.00 (processing: 35310.00)
+    PICKUP Customer 75 at time 298279.00
+    DROPOFF Customer 38 at time 302741.00 (processing: 1966.00)
+    PICKUP Customer 48 at time 309949.00
+    PICKUP Customer 38 at time 310381.00
+    PICKUP Customer 147 at time 311487.00
+    PICKUP Customer 146 at time 311678.00
+
+Agent 5:
+  Finish Time: 314324.00
+  Route Travel Time: 55263.00
+  Operations:
+    DROPOFF Customer 134 at time 3564.00 (processing: 92120.00)
+    DROPOFF Customer 170 at time 3623.00 (processing: 19030.00)
+    DROPOFF Customer 6 at time 5705.00 (processing: 34100.00)
+    DROPOFF Customer 5 at time 5791.00 (processing: 71820.00)
+    PICKUP Customer 135 at time 10820.00
+    DROPOFF Customer 183 at time 10956.00 (processing: 17823.00)
+    PICKUP Customer 170 at time 22653.00
+    DROPOFF Customer 169 at time 22776.00 (processing: 95166.00)
+    PICKUP Customer 132 at time 23083.00
+    DROPOFF Customer 166 at time 23302.00 (processing: 32500.00)
+    PICKUP Customer 183 at time 28779.00
+    DROPOFF Customer 140 at time 28852.00 (processing: 38346.00)
+    PICKUP Customer 157 at time 33554.00
+    DROPOFF Customer 158 at time 33663.00 (processing: 41970.00)
+    PICKUP Customer 166 at time 55802.00
+    DROPOFF Customer 167 at time 55886.00 (processing: 13932.00)
+    PICKUP Customer 140 at time 67198.00
+    DROPOFF Customer 184 at time 67263.00 (processing: 27846.00)
+    PICKUP Customer 5 at time 77611.00
+    DROPOFF Customer 16 at time 78180.00 (processing: 2927.00)
+    PICKUP Customer 134 at time 95684.00
+    DROPOFF Customer 172 at time 95905.00 (processing: 53805.00)
+    PICKUP Customer 184 at time 96335.00
+    DROPOFF Customer 185 at time 96465.00 (processing: 43664.00)
+    PICKUP Customer 116 at time 98077.00
+    DROPOFF Customer 101 at time 98242.00 (processing: 4001.00)
+    PICKUP Customer 101 at time 102243.00
+    DROPOFF Customer 155 at time 102368.00 (processing: 71820.00)
+    PICKUP Customer 169 at time 117942.00
+    DROPOFF Customer 168 at time 118082.00 (processing: 5335.00)
+    PICKUP Customer 57 at time 124153.00
+    DROPOFF Customer 162 at time 125530.00 (processing: 60270.00)
+    PICKUP Customer 168 at time 125698.00
+    DROPOFF Customer 173 at time 126054.00 (processing: 118460.00)
+    PICKUP Customer 163 at time 128021.00
+    DROPOFF Customer 179 at time 128649.00 (processing: 83283.00)
+    PICKUP Customer 8 at time 134209.00
+    DROPOFF Customer 14 at time 134794.00 (processing: 48328.00)
+    PICKUP Customer 185 at time 140129.00
+    DROPOFF Customer 174 at time 140307.00 (processing: 2633.00)
+    PICKUP Customer 174 at time 142940.00
+    DROPOFF Customer 175 at time 143091.00 (processing: 27370.00)
+    PICKUP Customer 138 at time 144459.00
+    DROPOFF Customer 139 at time 144565.00 (processing: 87500.00)
+    PICKUP Customer 175 at time 170461.00
+    DROPOFF Customer 40 at time 171641.00 (processing: 788.00)
+    PICKUP Customer 155 at time 174188.00
+    DROPOFF Customer 97 at time 174365.00 (processing: 1725.00)
+    PICKUP Customer 97 at time 176090.00
+    DROPOFF Customer 87 at time 176269.00 (processing: 23868.00)
+    PICKUP Customer 190 at time 185795.00
+    DROPOFF Customer 191 at time 185947.00 (processing: 8980.00)
+    PICKUP Customer 191 at time 194927.00
+    DROPOFF Customer 196 at time 195121.00 (processing: 24147.00)
+    PICKUP Customer 87 at time 200137.00
+    DROPOFF Customer 91 at time 200322.00 (processing: 6700.00)
+    PICKUP Customer 91 at time 207022.00
+    DROPOFF Customer 186 at time 208497.00 (processing: 25065.00)
+    PICKUP Customer 100 at time 211739.00
+    DROPOFF Customer 92 at time 212114.00 (processing: 63826.00)
+    PICKUP Customer 198 at time 225357.00
+    DROPOFF Customer 193 at time 225862.00 (processing: 71552.00)
+    PICKUP Customer 186 at time 233562.00
+    DROPOFF Customer 149 at time 233832.00 (processing: 10200.00)
+    PICKUP Customer 149 at time 244032.00
+    DROPOFF Customer 150 at time 244112.00 (processing: 13503.00)
+    PICKUP Customer 93 at time 254895.00
+    DROPOFF Customer 136 at time 256127.00 (processing: 54795.00)
+    PICKUP Customer 150 at time 257615.00
+    PICKUP Customer 35 at time 259041.00
+    DROPOFF Customer 146 at time 260090.00 (processing: 51262.00)
+    DROPOFF Customer 148 at time 260352.00 (processing: 4144.00)
+    PICKUP Customer 107 at time 297507.00
+    DROPOFF Customer 188 at time 298749.00 (processing: 10230.00)
+    PICKUP Customer 188 at time 308979.00
+    PICKUP Customer 152 at time 309912.00
+    PICKUP Customer 154 at time 310274.00
+    PICKUP Customer 136 at time 311446.00
+
